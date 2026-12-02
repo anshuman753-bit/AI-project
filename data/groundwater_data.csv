@@ -1,0 +1,937 @@
+Date,State,District,Station,Latitude,Longitude,Water_Level_MBGL,Rainfall_MM,Season,Data_Source
+2012-01-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,25.49,11.5,Winter,CGWB-IndiaWRIS-Standard
+2012-05-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,26.86,24.9,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2012-08-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,22.88,205.5,Monsoon,CGWB-IndiaWRIS-Standard
+2012-11-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,23.75,50.1,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2013-01-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,26.1,17.2,Winter,CGWB-IndiaWRIS-Standard
+2013-05-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,27.43,26.3,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2013-08-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,23.65,244.0,Monsoon,CGWB-IndiaWRIS-Standard
+2013-11-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,24.79,79.4,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2014-01-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,26.87,11.2,Winter,CGWB-IndiaWRIS-Standard
+2014-05-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,28.52,25.8,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2014-08-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,24.5,301.7,Monsoon,CGWB-IndiaWRIS-Standard
+2014-11-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,25.62,72.6,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2015-01-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,28.35,15.8,Winter,CGWB-IndiaWRIS-Standard
+2015-05-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,29.05,31.0,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2015-08-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,26.05,242.6,Monsoon,CGWB-IndiaWRIS-Standard
+2015-11-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,25.97,52.8,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2016-01-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,27.65,15.8,Winter,CGWB-IndiaWRIS-Standard
+2016-05-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,29.94,18.7,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2016-08-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,26.21,248.0,Monsoon,CGWB-IndiaWRIS-Standard
+2016-11-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,27.7,77.2,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2017-01-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,28.88,18.7,Winter,CGWB-IndiaWRIS-Standard
+2017-05-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,31.09,29.8,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2017-08-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,26.43,352.7,Monsoon,CGWB-IndiaWRIS-Standard
+2017-11-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,28.49,79.3,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2018-01-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,30.4,19.4,Winter,CGWB-IndiaWRIS-Standard
+2018-05-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,31.56,19.8,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2018-08-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,27.09,358.9,Monsoon,CGWB-IndiaWRIS-Standard
+2018-11-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,29.12,78.3,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2019-01-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,30.75,14.2,Winter,CGWB-IndiaWRIS-Standard
+2019-05-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,32.95,21.6,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2019-08-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,28.49,325.2,Monsoon,CGWB-IndiaWRIS-Standard
+2019-11-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,29.46,82.3,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2020-01-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,31.43,14.6,Winter,CGWB-IndiaWRIS-Standard
+2020-05-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,33.54,19.4,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2020-08-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,29.33,234.4,Monsoon,CGWB-IndiaWRIS-Standard
+2020-11-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,30.43,71.7,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2021-01-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,31.86,11.5,Winter,CGWB-IndiaWRIS-Standard
+2021-05-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,34.57,27.6,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2021-08-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,30.63,283.4,Monsoon,CGWB-IndiaWRIS-Standard
+2021-11-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,31.09,78.7,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2022-01-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,33.91,18.4,Winter,CGWB-IndiaWRIS-Standard
+2022-05-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,35.53,23.6,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2022-08-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,31.11,314.3,Monsoon,CGWB-IndiaWRIS-Standard
+2022-11-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,32.33,53.8,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2023-01-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,34.36,14.0,Winter,CGWB-IndiaWRIS-Standard
+2023-05-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,35.1,24.1,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2023-08-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,31.59,282.4,Monsoon,CGWB-IndiaWRIS-Standard
+2023-11-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,32.9,76.1,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2024-01-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,35.36,18.3,Winter,CGWB-IndiaWRIS-Standard
+2024-05-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,36.04,31.7,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2024-08-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,31.89,273.1,Monsoon,CGWB-IndiaWRIS-Standard
+2024-11-15,Rajasthan,Jaipur,Amer,26.9855,75.8507,33.43,83.7,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2012-01-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,21.19,13.5,Winter,CGWB-IndiaWRIS-Standard
+2012-05-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,23.53,28.7,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2012-08-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,18.4,335.8,Monsoon,CGWB-IndiaWRIS-Standard
+2012-11-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,19.37,65.3,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2013-01-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,22.21,16.2,Winter,CGWB-IndiaWRIS-Standard
+2013-05-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,24.4,21.4,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2013-08-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,19.4,327.0,Monsoon,CGWB-IndiaWRIS-Standard
+2013-11-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,21.17,49.7,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2014-01-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,23.14,19.2,Winter,CGWB-IndiaWRIS-Standard
+2014-05-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,25.83,22.6,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2014-08-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,20.28,213.2,Monsoon,CGWB-IndiaWRIS-Standard
+2014-11-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,21.38,82.1,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2015-01-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,23.79,13.2,Winter,CGWB-IndiaWRIS-Standard
+2015-05-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,26.25,28.1,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2015-08-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,21.02,254.1,Monsoon,CGWB-IndiaWRIS-Standard
+2015-11-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,21.97,69.7,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2016-01-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,24.65,17.3,Winter,CGWB-IndiaWRIS-Standard
+2016-05-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,27.21,17.9,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2016-08-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,22.42,310.8,Monsoon,CGWB-IndiaWRIS-Standard
+2016-11-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,23.09,62.9,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2017-01-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,25.24,12.0,Winter,CGWB-IndiaWRIS-Standard
+2017-05-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,27.21,29.4,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2017-08-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,22.41,209.8,Monsoon,CGWB-IndiaWRIS-Standard
+2017-11-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,24.26,72.0,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2018-01-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,26.2,19.1,Winter,CGWB-IndiaWRIS-Standard
+2018-05-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,29.19,19.8,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2018-08-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,23.9,266.5,Monsoon,CGWB-IndiaWRIS-Standard
+2018-11-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,24.88,70.4,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2019-01-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,27.01,19.4,Winter,CGWB-IndiaWRIS-Standard
+2019-05-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,29.54,23.6,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2019-08-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,24.49,231.8,Monsoon,CGWB-IndiaWRIS-Standard
+2019-11-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,25.94,46.7,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2020-01-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,28.01,18.3,Winter,CGWB-IndiaWRIS-Standard
+2020-05-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,31.19,24.6,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2020-08-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,25.59,325.5,Monsoon,CGWB-IndiaWRIS-Standard
+2020-11-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,26.87,78.4,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2021-01-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,29.57,11.7,Winter,CGWB-IndiaWRIS-Standard
+2021-05-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,32.05,18.0,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2021-08-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,26.44,329.8,Monsoon,CGWB-IndiaWRIS-Standard
+2021-11-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,27.86,64.3,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2022-01-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,30.01,12.3,Winter,CGWB-IndiaWRIS-Standard
+2022-05-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,33.11,24.9,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2022-08-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,27.32,241.2,Monsoon,CGWB-IndiaWRIS-Standard
+2022-11-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,28.27,76.6,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2023-01-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,30.99,10.6,Winter,CGWB-IndiaWRIS-Standard
+2023-05-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,32.72,18.6,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2023-08-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,28.01,296.8,Monsoon,CGWB-IndiaWRIS-Standard
+2023-11-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,28.56,56.9,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2024-01-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,32.32,17.5,Winter,CGWB-IndiaWRIS-Standard
+2024-05-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,34.43,18.1,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2024-08-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,28.73,236.7,Monsoon,CGWB-IndiaWRIS-Standard
+2024-11-15,Karnataka,Bengaluru Urban,Anekal,12.7107,77.6974,30.3,84.0,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2012-01-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,8.47,12.7,Winter,CGWB-IndiaWRIS-Standard
+2012-05-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,10.18,31.4,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2012-08-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,5.45,277.6,Monsoon,CGWB-IndiaWRIS-Standard
+2012-11-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,6.65,55.5,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2013-01-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,8.11,17.7,Winter,CGWB-IndiaWRIS-Standard
+2013-05-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,9.94,25.6,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2013-08-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,6.28,316.3,Monsoon,CGWB-IndiaWRIS-Standard
+2013-11-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,6.45,56.1,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2014-01-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,8.36,12.1,Winter,CGWB-IndiaWRIS-Standard
+2014-05-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,10.5,27.7,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2014-08-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,6.25,315.1,Monsoon,CGWB-IndiaWRIS-Standard
+2014-11-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,6.79,49.7,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2015-01-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,8.4,19.2,Winter,CGWB-IndiaWRIS-Standard
+2015-05-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,10.98,24.8,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2015-08-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,6.54,203.3,Monsoon,CGWB-IndiaWRIS-Standard
+2015-11-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,7.98,70.2,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2016-01-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,9.25,17.9,Winter,CGWB-IndiaWRIS-Standard
+2016-05-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,11.27,30.8,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2016-08-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,6.47,298.6,Monsoon,CGWB-IndiaWRIS-Standard
+2016-11-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,7.52,61.5,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2017-01-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,9.02,17.5,Winter,CGWB-IndiaWRIS-Standard
+2017-05-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,11.09,21.6,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2017-08-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,6.86,308.1,Monsoon,CGWB-IndiaWRIS-Standard
+2017-11-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,8.44,49.2,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2018-01-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,9.42,15.8,Winter,CGWB-IndiaWRIS-Standard
+2018-05-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,12.33,20.0,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2018-08-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,7.43,232.4,Monsoon,CGWB-IndiaWRIS-Standard
+2018-11-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,8.4,49.2,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2019-01-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,9.97,16.0,Winter,CGWB-IndiaWRIS-Standard
+2019-05-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,11.78,25.7,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2019-08-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,7.27,295.9,Monsoon,CGWB-IndiaWRIS-Standard
+2019-11-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,8.02,64.9,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2020-01-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,9.93,14.4,Winter,CGWB-IndiaWRIS-Standard
+2020-05-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,12.65,28.3,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2020-08-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,7.91,242.1,Monsoon,CGWB-IndiaWRIS-Standard
+2020-11-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,9.32,48.6,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2021-01-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,10.25,12.5,Winter,CGWB-IndiaWRIS-Standard
+2021-05-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,11.97,22.8,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2021-08-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,7.97,207.4,Monsoon,CGWB-IndiaWRIS-Standard
+2021-11-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,8.73,76.7,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2022-01-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,10.79,18.4,Winter,CGWB-IndiaWRIS-Standard
+2022-05-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,12.04,27.3,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2022-08-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,7.51,251.9,Monsoon,CGWB-IndiaWRIS-Standard
+2022-11-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,9.38,71.6,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2023-01-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,11.54,14.7,Winter,CGWB-IndiaWRIS-Standard
+2023-05-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,12.98,18.4,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2023-08-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,8.66,225.5,Monsoon,CGWB-IndiaWRIS-Standard
+2023-11-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,9.53,72.4,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2024-01-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,11.27,11.4,Winter,CGWB-IndiaWRIS-Standard
+2024-05-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,12.59,24.3,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2024-08-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,8.45,307.7,Monsoon,CGWB-IndiaWRIS-Standard
+2024-11-15,Uttar Pradesh,Lucknow,Bakshi Ka Talab,26.9833,80.9333,10.18,76.5,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2012-01-15,Maharashtra,Pune,Baramati,18.1519,74.5772,8.91,19.4,Winter,CGWB-IndiaWRIS-Standard
+2012-05-15,Maharashtra,Pune,Baramati,18.1519,74.5772,11.52,30.1,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2012-08-15,Maharashtra,Pune,Baramati,18.1519,74.5772,6.2,295.3,Monsoon,CGWB-IndiaWRIS-Standard
+2012-11-15,Maharashtra,Pune,Baramati,18.1519,74.5772,7.85,61.1,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2013-01-15,Maharashtra,Pune,Baramati,18.1519,74.5772,9.55,17.7,Winter,CGWB-IndiaWRIS-Standard
+2013-05-15,Maharashtra,Pune,Baramati,18.1519,74.5772,11.76,17.6,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2013-08-15,Maharashtra,Pune,Baramati,18.1519,74.5772,6.18,286.3,Monsoon,CGWB-IndiaWRIS-Standard
+2013-11-15,Maharashtra,Pune,Baramati,18.1519,74.5772,7.23,81.4,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2014-01-15,Maharashtra,Pune,Baramati,18.1519,74.5772,9.5,17.1,Winter,CGWB-IndiaWRIS-Standard
+2014-05-15,Maharashtra,Pune,Baramati,18.1519,74.5772,11.81,24.3,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2014-08-15,Maharashtra,Pune,Baramati,18.1519,74.5772,6.79,219.7,Monsoon,CGWB-IndiaWRIS-Standard
+2014-11-15,Maharashtra,Pune,Baramati,18.1519,74.5772,7.64,52.4,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2015-01-15,Maharashtra,Pune,Baramati,18.1519,74.5772,9.36,18.7,Winter,CGWB-IndiaWRIS-Standard
+2015-05-15,Maharashtra,Pune,Baramati,18.1519,74.5772,12.59,22.9,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2015-08-15,Maharashtra,Pune,Baramati,18.1519,74.5772,7.88,198.2,Monsoon,CGWB-IndiaWRIS-Standard
+2015-11-15,Maharashtra,Pune,Baramati,18.1519,74.5772,8.91,71.4,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2016-01-15,Maharashtra,Pune,Baramati,18.1519,74.5772,10.56,11.3,Winter,CGWB-IndiaWRIS-Standard
+2016-05-15,Maharashtra,Pune,Baramati,18.1519,74.5772,12.57,32.5,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2016-08-15,Maharashtra,Pune,Baramati,18.1519,74.5772,8.48,207.3,Monsoon,CGWB-IndiaWRIS-Standard
+2016-11-15,Maharashtra,Pune,Baramati,18.1519,74.5772,8.88,74.7,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2017-01-15,Maharashtra,Pune,Baramati,18.1519,74.5772,11.08,12.3,Winter,CGWB-IndiaWRIS-Standard
+2017-05-15,Maharashtra,Pune,Baramati,18.1519,74.5772,13.26,20.4,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2017-08-15,Maharashtra,Pune,Baramati,18.1519,74.5772,7.92,290.9,Monsoon,CGWB-IndiaWRIS-Standard
+2017-11-15,Maharashtra,Pune,Baramati,18.1519,74.5772,9.02,48.1,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2018-01-15,Maharashtra,Pune,Baramati,18.1519,74.5772,11.27,15.2,Winter,CGWB-IndiaWRIS-Standard
+2018-05-15,Maharashtra,Pune,Baramati,18.1519,74.5772,14.19,24.1,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2018-08-15,Maharashtra,Pune,Baramati,18.1519,74.5772,8.72,222.1,Monsoon,CGWB-IndiaWRIS-Standard
+2018-11-15,Maharashtra,Pune,Baramati,18.1519,74.5772,8.84,52.6,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2019-01-15,Maharashtra,Pune,Baramati,18.1519,74.5772,11.21,16.3,Winter,CGWB-IndiaWRIS-Standard
+2019-05-15,Maharashtra,Pune,Baramati,18.1519,74.5772,13.74,23.6,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2019-08-15,Maharashtra,Pune,Baramati,18.1519,74.5772,8.96,200.6,Monsoon,CGWB-IndiaWRIS-Standard
+2019-11-15,Maharashtra,Pune,Baramati,18.1519,74.5772,10.36,54.2,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2020-01-15,Maharashtra,Pune,Baramati,18.1519,74.5772,12.31,10.7,Winter,CGWB-IndiaWRIS-Standard
+2020-05-15,Maharashtra,Pune,Baramati,18.1519,74.5772,13.96,19.1,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2020-08-15,Maharashtra,Pune,Baramati,18.1519,74.5772,8.8,305.7,Monsoon,CGWB-IndiaWRIS-Standard
+2020-11-15,Maharashtra,Pune,Baramati,18.1519,74.5772,10.44,54.8,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2021-01-15,Maharashtra,Pune,Baramati,18.1519,74.5772,12.32,17.0,Winter,CGWB-IndiaWRIS-Standard
+2021-05-15,Maharashtra,Pune,Baramati,18.1519,74.5772,14.58,30.3,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2021-08-15,Maharashtra,Pune,Baramati,18.1519,74.5772,9.21,308.2,Monsoon,CGWB-IndiaWRIS-Standard
+2021-11-15,Maharashtra,Pune,Baramati,18.1519,74.5772,11.02,53.5,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2022-01-15,Maharashtra,Pune,Baramati,18.1519,74.5772,12.96,10.6,Winter,CGWB-IndiaWRIS-Standard
+2022-05-15,Maharashtra,Pune,Baramati,18.1519,74.5772,14.95,18.8,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2022-08-15,Maharashtra,Pune,Baramati,18.1519,74.5772,9.8,266.8,Monsoon,CGWB-IndiaWRIS-Standard
+2022-11-15,Maharashtra,Pune,Baramati,18.1519,74.5772,10.53,80.3,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2023-01-15,Maharashtra,Pune,Baramati,18.1519,74.5772,12.92,12.8,Winter,CGWB-IndiaWRIS-Standard
+2023-05-15,Maharashtra,Pune,Baramati,18.1519,74.5772,15.78,23.2,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2023-08-15,Maharashtra,Pune,Baramati,18.1519,74.5772,9.49,300.9,Monsoon,CGWB-IndiaWRIS-Standard
+2023-11-15,Maharashtra,Pune,Baramati,18.1519,74.5772,11.53,61.5,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2024-01-15,Maharashtra,Pune,Baramati,18.1519,74.5772,12.73,13.2,Winter,CGWB-IndiaWRIS-Standard
+2024-05-15,Maharashtra,Pune,Baramati,18.1519,74.5772,16.35,31.7,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2024-08-15,Maharashtra,Pune,Baramati,18.1519,74.5772,10.19,341.9,Monsoon,CGWB-IndiaWRIS-Standard
+2024-11-15,Maharashtra,Pune,Baramati,18.1519,74.5772,11.8,64.5,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2012-01-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,18.65,17.1,Winter,CGWB-IndiaWRIS-Standard
+2012-05-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,20.17,25.6,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2012-08-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,15.71,246.0,Monsoon,CGWB-IndiaWRIS-Standard
+2012-11-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,17.61,67.5,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2013-01-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,19.03,16.2,Winter,CGWB-IndiaWRIS-Standard
+2013-05-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,20.84,28.9,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2013-08-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,16.13,197.6,Monsoon,CGWB-IndiaWRIS-Standard
+2013-11-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,16.83,55.1,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2014-01-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,19.24,17.7,Winter,CGWB-IndiaWRIS-Standard
+2014-05-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,20.96,20.6,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2014-08-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,17.31,299.5,Monsoon,CGWB-IndiaWRIS-Standard
+2014-11-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,17.94,52.8,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2015-01-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,20.28,15.5,Winter,CGWB-IndiaWRIS-Standard
+2015-05-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,21.6,17.6,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2015-08-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,17.0,357.0,Monsoon,CGWB-IndiaWRIS-Standard
+2015-11-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,18.58,59.8,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2016-01-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,20.11,13.3,Winter,CGWB-IndiaWRIS-Standard
+2016-05-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,22.21,30.6,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2016-08-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,18.43,344.9,Monsoon,CGWB-IndiaWRIS-Standard
+2016-11-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,18.76,68.6,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2017-01-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,20.47,16.8,Winter,CGWB-IndiaWRIS-Standard
+2017-05-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,22.29,17.5,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2017-08-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,17.84,329.4,Monsoon,CGWB-IndiaWRIS-Standard
+2017-11-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,19.9,49.1,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2018-01-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,21.32,16.3,Winter,CGWB-IndiaWRIS-Standard
+2018-05-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,24.36,18.5,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2018-08-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,19.46,290.2,Monsoon,CGWB-IndiaWRIS-Standard
+2018-11-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,20.71,69.0,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2019-01-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,22.42,12.9,Winter,CGWB-IndiaWRIS-Standard
+2019-05-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,24.22,29.9,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2019-08-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,19.19,205.8,Monsoon,CGWB-IndiaWRIS-Standard
+2019-11-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,20.55,58.5,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2020-01-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,22.86,17.6,Winter,CGWB-IndiaWRIS-Standard
+2020-05-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,24.89,25.3,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2020-08-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,19.62,251.1,Monsoon,CGWB-IndiaWRIS-Standard
+2020-11-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,21.04,62.4,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2021-01-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,23.14,15.9,Winter,CGWB-IndiaWRIS-Standard
+2021-05-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,25.07,28.5,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2021-08-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,20.22,302.9,Monsoon,CGWB-IndiaWRIS-Standard
+2021-11-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,22.3,76.1,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2022-01-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,23.64,18.1,Winter,CGWB-IndiaWRIS-Standard
+2022-05-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,25.32,23.3,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2022-08-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,21.78,227.0,Monsoon,CGWB-IndiaWRIS-Standard
+2022-11-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,22.74,59.6,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2023-01-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,24.32,13.2,Winter,CGWB-IndiaWRIS-Standard
+2023-05-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,25.59,31.6,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2023-08-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,21.51,342.6,Monsoon,CGWB-IndiaWRIS-Standard
+2023-11-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,22.2,78.3,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2024-01-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,25.0,14.6,Winter,CGWB-IndiaWRIS-Standard
+2024-05-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,26.57,24.7,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2024-08-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,22.21,269.4,Monsoon,CGWB-IndiaWRIS-Standard
+2024-11-15,Gujarat,Ahmedabad,Daskroi,23.0225,72.5714,23.92,74.0,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2012-01-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,7.43,16.1,Winter,CGWB-IndiaWRIS-Standard
+2012-05-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,9.11,28.0,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2012-08-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,4.57,250.8,Monsoon,CGWB-IndiaWRIS-Standard
+2012-11-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,5.82,65.7,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2013-01-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,7.45,10.8,Winter,CGWB-IndiaWRIS-Standard
+2013-05-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,9.38,18.7,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2013-08-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,4.4,291.3,Monsoon,CGWB-IndiaWRIS-Standard
+2013-11-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,5.81,72.4,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2014-01-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,7.43,12.0,Winter,CGWB-IndiaWRIS-Standard
+2014-05-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,9.92,19.1,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2014-08-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,5.34,201.3,Monsoon,CGWB-IndiaWRIS-Standard
+2014-11-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,6.33,82.0,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2015-01-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,7.75,16.9,Winter,CGWB-IndiaWRIS-Standard
+2015-05-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,9.59,30.6,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2015-08-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,5.26,253.0,Monsoon,CGWB-IndiaWRIS-Standard
+2015-11-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,6.33,77.3,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2016-01-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,8.29,14.6,Winter,CGWB-IndiaWRIS-Standard
+2016-05-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,9.99,27.2,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2016-08-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,5.66,209.7,Monsoon,CGWB-IndiaWRIS-Standard
+2016-11-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,6.28,47.9,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2017-01-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,7.7,18.3,Winter,CGWB-IndiaWRIS-Standard
+2017-05-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,9.85,20.8,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2017-08-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,5.33,306.7,Monsoon,CGWB-IndiaWRIS-Standard
+2017-11-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,6.11,64.9,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2018-01-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,8.64,12.6,Winter,CGWB-IndiaWRIS-Standard
+2018-05-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,10.27,32.4,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2018-08-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,5.26,229.5,Monsoon,CGWB-IndiaWRIS-Standard
+2018-11-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,6.45,72.0,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2019-01-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,8.04,18.3,Winter,CGWB-IndiaWRIS-Standard
+2019-05-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,9.64,28.4,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2019-08-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,5.18,254.1,Monsoon,CGWB-IndiaWRIS-Standard
+2019-11-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,7.06,60.0,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2020-01-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,8.31,14.4,Winter,CGWB-IndiaWRIS-Standard
+2020-05-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,10.69,28.4,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2020-08-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,5.83,347.3,Monsoon,CGWB-IndiaWRIS-Standard
+2020-11-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,6.59,61.9,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2021-01-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,8.56,18.7,Winter,CGWB-IndiaWRIS-Standard
+2021-05-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,9.87,20.7,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2021-08-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,6.06,319.2,Monsoon,CGWB-IndiaWRIS-Standard
+2021-11-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,7.19,50.6,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2022-01-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,8.6,12.1,Winter,CGWB-IndiaWRIS-Standard
+2022-05-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,10.61,21.1,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2022-08-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,5.64,237.5,Monsoon,CGWB-IndiaWRIS-Standard
+2022-11-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,7.22,79.5,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2023-01-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,8.8,13.7,Winter,CGWB-IndiaWRIS-Standard
+2023-05-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,9.62,26.4,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2023-08-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,5.62,358.9,Monsoon,CGWB-IndiaWRIS-Standard
+2023-11-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,6.52,55.6,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2024-01-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,8.18,17.5,Winter,CGWB-IndiaWRIS-Standard
+2024-05-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,11.13,19.5,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2024-08-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,5.83,235.7,Monsoon,CGWB-IndiaWRIS-Standard
+2024-11-15,Karnataka,Belagavi,Gokak,16.1667,74.8333,7.17,48.4,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2012-01-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,9.53,16.0,Winter,CGWB-IndiaWRIS-Standard
+2012-05-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,12.06,19.5,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2012-08-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,7.13,356.7,Monsoon,CGWB-IndiaWRIS-Standard
+2012-11-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,8.49,48.2,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2013-01-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,9.9,12.9,Winter,CGWB-IndiaWRIS-Standard
+2013-05-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,12.03,21.2,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2013-08-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,6.98,241.7,Monsoon,CGWB-IndiaWRIS-Standard
+2013-11-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,8.39,75.1,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2014-01-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,10.66,11.1,Winter,CGWB-IndiaWRIS-Standard
+2014-05-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,12.21,24.8,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2014-08-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,6.41,254.4,Monsoon,CGWB-IndiaWRIS-Standard
+2014-11-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,8.77,80.6,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2015-01-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,10.36,18.9,Winter,CGWB-IndiaWRIS-Standard
+2015-05-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,12.68,18.3,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2015-08-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,6.91,318.8,Monsoon,CGWB-IndiaWRIS-Standard
+2015-11-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,8.47,83.8,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2016-01-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,10.82,12.3,Winter,CGWB-IndiaWRIS-Standard
+2016-05-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,12.26,26.0,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2016-08-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,7.82,298.2,Monsoon,CGWB-IndiaWRIS-Standard
+2016-11-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,8.85,59.1,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2017-01-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,10.48,18.2,Winter,CGWB-IndiaWRIS-Standard
+2017-05-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,12.62,25.9,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2017-08-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,7.5,340.5,Monsoon,CGWB-IndiaWRIS-Standard
+2017-11-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,9.08,73.7,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2018-01-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,11.0,15.4,Winter,CGWB-IndiaWRIS-Standard
+2018-05-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,12.97,18.7,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2018-08-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,7.68,223.9,Monsoon,CGWB-IndiaWRIS-Standard
+2018-11-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,8.24,82.4,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2019-01-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,11.29,14.7,Winter,CGWB-IndiaWRIS-Standard
+2019-05-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,13.62,23.7,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2019-08-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,8.48,206.5,Monsoon,CGWB-IndiaWRIS-Standard
+2019-11-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,10.18,65.5,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2020-01-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,11.28,11.0,Winter,CGWB-IndiaWRIS-Standard
+2020-05-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,13.98,29.3,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2020-08-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,8.23,223.7,Monsoon,CGWB-IndiaWRIS-Standard
+2020-11-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,9.38,58.4,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2021-01-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,11.58,12.3,Winter,CGWB-IndiaWRIS-Standard
+2021-05-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,14.27,30.7,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2021-08-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,8.56,361.5,Monsoon,CGWB-IndiaWRIS-Standard
+2021-11-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,9.31,75.6,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2022-01-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,12.05,15.3,Winter,CGWB-IndiaWRIS-Standard
+2022-05-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,13.87,25.0,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2022-08-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,8.96,334.1,Monsoon,CGWB-IndiaWRIS-Standard
+2022-11-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,9.8,60.3,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2023-01-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,11.98,13.1,Winter,CGWB-IndiaWRIS-Standard
+2023-05-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,13.6,29.4,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2023-08-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,9.72,330.0,Monsoon,CGWB-IndiaWRIS-Standard
+2023-11-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,10.64,60.9,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2024-01-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,12.16,11.9,Winter,CGWB-IndiaWRIS-Standard
+2024-05-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,14.6,27.9,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2024-08-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,9.03,340.0,Monsoon,CGWB-IndiaWRIS-Standard
+2024-11-15,Gujarat,Rajkot,Gondal,21.9619,70.7994,10.82,80.8,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2012-01-15,Maharashtra,Pune,Haveli,18.5204,73.8567,7.03,11.9,Winter,CGWB-IndiaWRIS-Standard
+2012-05-15,Maharashtra,Pune,Haveli,18.5204,73.8567,8.96,24.7,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2012-08-15,Maharashtra,Pune,Haveli,18.5204,73.8567,2.93,252.5,Monsoon,CGWB-IndiaWRIS-Standard
+2012-11-15,Maharashtra,Pune,Haveli,18.5204,73.8567,4.69,50.7,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2013-01-15,Maharashtra,Pune,Haveli,18.5204,73.8567,7.31,12.8,Winter,CGWB-IndiaWRIS-Standard
+2013-05-15,Maharashtra,Pune,Haveli,18.5204,73.8567,9.49,27.7,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2013-08-15,Maharashtra,Pune,Haveli,18.5204,73.8567,3.49,275.2,Monsoon,CGWB-IndiaWRIS-Standard
+2013-11-15,Maharashtra,Pune,Haveli,18.5204,73.8567,5.33,61.6,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2014-01-15,Maharashtra,Pune,Haveli,18.5204,73.8567,7.31,18.0,Winter,CGWB-IndiaWRIS-Standard
+2014-05-15,Maharashtra,Pune,Haveli,18.5204,73.8567,9.77,32.0,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2014-08-15,Maharashtra,Pune,Haveli,18.5204,73.8567,3.59,353.6,Monsoon,CGWB-IndiaWRIS-Standard
+2014-11-15,Maharashtra,Pune,Haveli,18.5204,73.8567,4.76,52.6,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2015-01-15,Maharashtra,Pune,Haveli,18.5204,73.8567,7.28,15.7,Winter,CGWB-IndiaWRIS-Standard
+2015-05-15,Maharashtra,Pune,Haveli,18.5204,73.8567,9.94,30.1,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2015-08-15,Maharashtra,Pune,Haveli,18.5204,73.8567,3.72,229.9,Monsoon,CGWB-IndiaWRIS-Standard
+2015-11-15,Maharashtra,Pune,Haveli,18.5204,73.8567,4.98,51.9,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2016-01-15,Maharashtra,Pune,Haveli,18.5204,73.8567,7.54,16.5,Winter,CGWB-IndiaWRIS-Standard
+2016-05-15,Maharashtra,Pune,Haveli,18.5204,73.8567,9.99,25.3,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2016-08-15,Maharashtra,Pune,Haveli,18.5204,73.8567,4.06,261.9,Monsoon,CGWB-IndiaWRIS-Standard
+2016-11-15,Maharashtra,Pune,Haveli,18.5204,73.8567,5.16,77.3,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2017-01-15,Maharashtra,Pune,Haveli,18.5204,73.8567,6.84,14.7,Winter,CGWB-IndiaWRIS-Standard
+2017-05-15,Maharashtra,Pune,Haveli,18.5204,73.8567,9.94,22.0,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2017-08-15,Maharashtra,Pune,Haveli,18.5204,73.8567,3.91,235.0,Monsoon,CGWB-IndiaWRIS-Standard
+2017-11-15,Maharashtra,Pune,Haveli,18.5204,73.8567,6.01,80.6,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2018-01-15,Maharashtra,Pune,Haveli,18.5204,73.8567,7.99,18.7,Winter,CGWB-IndiaWRIS-Standard
+2018-05-15,Maharashtra,Pune,Haveli,18.5204,73.8567,9.67,26.9,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2018-08-15,Maharashtra,Pune,Haveli,18.5204,73.8567,3.54,219.4,Monsoon,CGWB-IndiaWRIS-Standard
+2018-11-15,Maharashtra,Pune,Haveli,18.5204,73.8567,5.98,76.5,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2019-01-15,Maharashtra,Pune,Haveli,18.5204,73.8567,8.08,18.5,Winter,CGWB-IndiaWRIS-Standard
+2019-05-15,Maharashtra,Pune,Haveli,18.5204,73.8567,11.38,29.3,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2019-08-15,Maharashtra,Pune,Haveli,18.5204,73.8567,4.05,237.7,Monsoon,CGWB-IndiaWRIS-Standard
+2019-11-15,Maharashtra,Pune,Haveli,18.5204,73.8567,5.43,74.5,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2020-01-15,Maharashtra,Pune,Haveli,18.5204,73.8567,8.03,17.4,Winter,CGWB-IndiaWRIS-Standard
+2020-05-15,Maharashtra,Pune,Haveli,18.5204,73.8567,10.57,30.7,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2020-08-15,Maharashtra,Pune,Haveli,18.5204,73.8567,4.72,214.6,Monsoon,CGWB-IndiaWRIS-Standard
+2020-11-15,Maharashtra,Pune,Haveli,18.5204,73.8567,5.7,78.5,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2021-01-15,Maharashtra,Pune,Haveli,18.5204,73.8567,8.06,17.7,Winter,CGWB-IndiaWRIS-Standard
+2021-05-15,Maharashtra,Pune,Haveli,18.5204,73.8567,10.55,19.7,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2021-08-15,Maharashtra,Pune,Haveli,18.5204,73.8567,4.77,317.0,Monsoon,CGWB-IndiaWRIS-Standard
+2021-11-15,Maharashtra,Pune,Haveli,18.5204,73.8567,5.7,70.5,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2022-01-15,Maharashtra,Pune,Haveli,18.5204,73.8567,8.45,12.8,Winter,CGWB-IndiaWRIS-Standard
+2022-05-15,Maharashtra,Pune,Haveli,18.5204,73.8567,11.7,22.7,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2022-08-15,Maharashtra,Pune,Haveli,18.5204,73.8567,4.03,273.6,Monsoon,CGWB-IndiaWRIS-Standard
+2022-11-15,Maharashtra,Pune,Haveli,18.5204,73.8567,6.7,82.4,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2023-01-15,Maharashtra,Pune,Haveli,18.5204,73.8567,8.55,15.1,Winter,CGWB-IndiaWRIS-Standard
+2023-05-15,Maharashtra,Pune,Haveli,18.5204,73.8567,10.8,26.7,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2023-08-15,Maharashtra,Pune,Haveli,18.5204,73.8567,4.84,313.0,Monsoon,CGWB-IndiaWRIS-Standard
+2023-11-15,Maharashtra,Pune,Haveli,18.5204,73.8567,6.58,81.5,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2024-01-15,Maharashtra,Pune,Haveli,18.5204,73.8567,8.33,15.7,Winter,CGWB-IndiaWRIS-Standard
+2024-05-15,Maharashtra,Pune,Haveli,18.5204,73.8567,11.51,26.6,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2024-08-15,Maharashtra,Pune,Haveli,18.5204,73.8567,5.51,353.0,Monsoon,CGWB-IndiaWRIS-Standard
+2024-11-15,Maharashtra,Pune,Haveli,18.5204,73.8567,6.3,81.6,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2012-01-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,4.44,14.3,Winter,CGWB-IndiaWRIS-Standard
+2012-05-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,6.25,17.8,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2012-08-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,2.11,302.4,Monsoon,CGWB-IndiaWRIS-Standard
+2012-11-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,2.4,55.6,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2013-01-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,4.41,19.4,Winter,CGWB-IndiaWRIS-Standard
+2013-05-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,6.09,25.4,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2013-08-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,1.76,199.1,Monsoon,CGWB-IndiaWRIS-Standard
+2013-11-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,2.68,81.2,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2014-01-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,4.37,13.0,Winter,CGWB-IndiaWRIS-Standard
+2014-05-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,5.76,25.8,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2014-08-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,2.26,230.7,Monsoon,CGWB-IndiaWRIS-Standard
+2014-11-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,3.07,45.9,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2015-01-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,4.34,15.9,Winter,CGWB-IndiaWRIS-Standard
+2015-05-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,6.39,27.5,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2015-08-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,1.21,283.2,Monsoon,CGWB-IndiaWRIS-Standard
+2015-11-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,2.4,47.3,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2016-01-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,4.38,11.2,Winter,CGWB-IndiaWRIS-Standard
+2016-05-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,5.75,26.5,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2016-08-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,1.59,244.5,Monsoon,CGWB-IndiaWRIS-Standard
+2016-11-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,2.31,59.4,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2017-01-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,3.81,15.6,Winter,CGWB-IndiaWRIS-Standard
+2017-05-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,6.32,24.6,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2017-08-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,1.92,319.1,Monsoon,CGWB-IndiaWRIS-Standard
+2017-11-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,2.81,53.9,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2018-01-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,3.9,15.0,Winter,CGWB-IndiaWRIS-Standard
+2018-05-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,5.94,26.5,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2018-08-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,2.1,213.9,Monsoon,CGWB-IndiaWRIS-Standard
+2018-11-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,2.45,48.4,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2019-01-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,4.04,16.7,Winter,CGWB-IndiaWRIS-Standard
+2019-05-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,6.47,24.0,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2019-08-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,1.9,330.3,Monsoon,CGWB-IndiaWRIS-Standard
+2019-11-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,2.45,72.6,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2020-01-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,4.22,13.7,Winter,CGWB-IndiaWRIS-Standard
+2020-05-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,5.25,18.9,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2020-08-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,1.57,227.1,Monsoon,CGWB-IndiaWRIS-Standard
+2020-11-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,2.82,66.6,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2021-01-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,4.08,17.8,Winter,CGWB-IndiaWRIS-Standard
+2021-05-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,5.96,27.4,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2021-08-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,1.84,237.9,Monsoon,CGWB-IndiaWRIS-Standard
+2021-11-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,2.71,64.6,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2022-01-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,4.05,12.1,Winter,CGWB-IndiaWRIS-Standard
+2022-05-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,5.77,26.0,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2022-08-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,1.2,351.3,Monsoon,CGWB-IndiaWRIS-Standard
+2022-11-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,2.87,83.4,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2023-01-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,3.84,18.3,Winter,CGWB-IndiaWRIS-Standard
+2023-05-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,5.89,30.2,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2023-08-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,1.78,202.2,Monsoon,CGWB-IndiaWRIS-Standard
+2023-11-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,2.27,68.8,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2024-01-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,3.65,11.2,Winter,CGWB-IndiaWRIS-Standard
+2024-05-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,5.49,27.9,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2024-08-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,1.84,207.0,Monsoon,CGWB-IndiaWRIS-Standard
+2024-11-15,Maharashtra,Nagpur,Hingna,21.0667,78.9667,2.09,57.8,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2012-01-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,25.02,17.7,Winter,CGWB-IndiaWRIS-Standard
+2012-05-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,26.62,20.3,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2012-08-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,22.33,331.6,Monsoon,CGWB-IndiaWRIS-Standard
+2012-11-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,23.64,80.4,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2013-01-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,25.4,12.6,Winter,CGWB-IndiaWRIS-Standard
+2013-05-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,27.34,23.9,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2013-08-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,23.35,197.2,Monsoon,CGWB-IndiaWRIS-Standard
+2013-11-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,24.34,65.4,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2014-01-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,26.1,11.6,Winter,CGWB-IndiaWRIS-Standard
+2014-05-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,28.25,22.6,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2014-08-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,24.14,283.2,Monsoon,CGWB-IndiaWRIS-Standard
+2014-11-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,25.34,72.9,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2015-01-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,27.64,19.2,Winter,CGWB-IndiaWRIS-Standard
+2015-05-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,29.32,21.3,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2015-08-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,24.48,243.9,Monsoon,CGWB-IndiaWRIS-Standard
+2015-11-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,26.14,46.9,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2016-01-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,28.52,11.0,Winter,CGWB-IndiaWRIS-Standard
+2016-05-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,31.16,21.7,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2016-08-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,26.03,220.3,Monsoon,CGWB-IndiaWRIS-Standard
+2016-11-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,27.21,64.6,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2017-01-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,29.85,12.6,Winter,CGWB-IndiaWRIS-Standard
+2017-05-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,31.51,28.4,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2017-08-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,27.54,302.4,Monsoon,CGWB-IndiaWRIS-Standard
+2017-11-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,27.56,66.4,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2018-01-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,30.05,10.9,Winter,CGWB-IndiaWRIS-Standard
+2018-05-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,32.0,26.4,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2018-08-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,27.46,304.4,Monsoon,CGWB-IndiaWRIS-Standard
+2018-11-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,29.02,52.3,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2019-01-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,31.03,18.9,Winter,CGWB-IndiaWRIS-Standard
+2019-05-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,33.69,19.6,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2019-08-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,28.68,351.3,Monsoon,CGWB-IndiaWRIS-Standard
+2019-11-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,29.84,79.7,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2020-01-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,32.58,17.9,Winter,CGWB-IndiaWRIS-Standard
+2020-05-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,33.67,25.8,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2020-08-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,29.34,211.6,Monsoon,CGWB-IndiaWRIS-Standard
+2020-11-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,30.96,80.5,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2021-01-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,33.34,13.6,Winter,CGWB-IndiaWRIS-Standard
+2021-05-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,35.32,22.7,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2021-08-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,31.03,345.0,Monsoon,CGWB-IndiaWRIS-Standard
+2021-11-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,31.95,75.9,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2022-01-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,33.96,12.0,Winter,CGWB-IndiaWRIS-Standard
+2022-05-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,36.08,31.0,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2022-08-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,31.9,196.9,Monsoon,CGWB-IndiaWRIS-Standard
+2022-11-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,32.55,51.8,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2023-01-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,35.8,16.4,Winter,CGWB-IndiaWRIS-Standard
+2023-05-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,37.12,20.9,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2023-08-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,32.41,250.7,Monsoon,CGWB-IndiaWRIS-Standard
+2023-11-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,34.03,74.6,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2024-01-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,36.44,16.4,Winter,CGWB-IndiaWRIS-Standard
+2024-05-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,38.04,26.0,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2024-08-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,33.61,240.6,Monsoon,CGWB-IndiaWRIS-Standard
+2024-11-15,Punjab,Ludhiana,Khanna,30.7071,76.2166,34.44,55.0,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2012-01-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,22.35,17.1,Winter,CGWB-IndiaWRIS-Standard
+2012-05-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,23.71,26.5,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2012-08-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,19.98,205.8,Monsoon,CGWB-IndiaWRIS-Standard
+2012-11-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,20.86,79.3,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2013-01-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,23.58,10.7,Winter,CGWB-IndiaWRIS-Standard
+2013-05-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,24.88,32.0,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2013-08-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,20.75,226.5,Monsoon,CGWB-IndiaWRIS-Standard
+2013-11-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,21.98,52.7,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2014-01-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,23.96,14.4,Winter,CGWB-IndiaWRIS-Standard
+2014-05-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,24.79,21.9,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2014-08-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,21.41,245.1,Monsoon,CGWB-IndiaWRIS-Standard
+2014-11-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,22.75,59.8,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2015-01-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,25.24,12.3,Winter,CGWB-IndiaWRIS-Standard
+2015-05-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,26.23,25.2,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2015-08-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,22.42,298.1,Monsoon,CGWB-IndiaWRIS-Standard
+2015-11-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,23.53,52.2,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2016-01-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,25.37,16.7,Winter,CGWB-IndiaWRIS-Standard
+2016-05-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,27.06,24.1,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2016-08-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,23.46,201.8,Monsoon,CGWB-IndiaWRIS-Standard
+2016-11-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,23.97,81.0,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2017-01-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,26.71,13.3,Winter,CGWB-IndiaWRIS-Standard
+2017-05-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,27.58,25.3,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2017-08-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,23.85,358.9,Monsoon,CGWB-IndiaWRIS-Standard
+2017-11-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,25.26,75.7,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2018-01-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,27.53,11.3,Winter,CGWB-IndiaWRIS-Standard
+2018-05-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,28.92,20.4,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2018-08-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,25.12,261.3,Monsoon,CGWB-IndiaWRIS-Standard
+2018-11-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,25.94,56.1,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2019-01-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,27.96,13.0,Winter,CGWB-IndiaWRIS-Standard
+2019-05-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,30.08,25.6,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2019-08-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,26.13,208.5,Monsoon,CGWB-IndiaWRIS-Standard
+2019-11-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,26.76,84.0,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2020-01-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,28.74,10.5,Winter,CGWB-IndiaWRIS-Standard
+2020-05-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,30.77,29.7,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2020-08-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,27.22,325.6,Monsoon,CGWB-IndiaWRIS-Standard
+2020-11-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,28.07,48.4,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2021-01-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,29.53,18.3,Winter,CGWB-IndiaWRIS-Standard
+2021-05-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,31.3,26.8,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2021-08-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,27.55,248.2,Monsoon,CGWB-IndiaWRIS-Standard
+2021-11-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,28.53,58.2,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2022-01-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,30.96,18.5,Winter,CGWB-IndiaWRIS-Standard
+2022-05-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,32.73,24.6,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2022-08-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,28.69,323.8,Monsoon,CGWB-IndiaWRIS-Standard
+2022-11-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,29.22,67.4,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2023-01-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,31.51,15.2,Winter,CGWB-IndiaWRIS-Standard
+2023-05-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,33.66,23.9,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2023-08-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,29.44,248.8,Monsoon,CGWB-IndiaWRIS-Standard
+2023-11-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,30.19,65.3,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2024-01-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,32.3,14.2,Winter,CGWB-IndiaWRIS-Standard
+2024-05-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,34.08,28.8,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2024-08-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,29.98,352.2,Monsoon,CGWB-IndiaWRIS-Standard
+2024-11-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,30.97,77.0,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2012-01-15,Punjab,Amritsar,Majitha,31.7583,74.9566,16.12,18.5,Winter,CGWB-IndiaWRIS-Standard
+2012-05-15,Punjab,Amritsar,Majitha,31.7583,74.9566,17.56,27.0,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2012-08-15,Punjab,Amritsar,Majitha,31.7583,74.9566,14.42,292.9,Monsoon,CGWB-IndiaWRIS-Standard
+2012-11-15,Punjab,Amritsar,Majitha,31.7583,74.9566,15.64,64.7,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2013-01-15,Punjab,Amritsar,Majitha,31.7583,74.9566,17.01,13.0,Winter,CGWB-IndiaWRIS-Standard
+2013-05-15,Punjab,Amritsar,Majitha,31.7583,74.9566,17.79,17.9,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2013-08-15,Punjab,Amritsar,Majitha,31.7583,74.9566,14.69,354.0,Monsoon,CGWB-IndiaWRIS-Standard
+2013-11-15,Punjab,Amritsar,Majitha,31.7583,74.9566,15.95,82.7,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2014-01-15,Punjab,Amritsar,Majitha,31.7583,74.9566,17.37,10.6,Winter,CGWB-IndiaWRIS-Standard
+2014-05-15,Punjab,Amritsar,Majitha,31.7583,74.9566,18.99,31.4,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2014-08-15,Punjab,Amritsar,Majitha,31.7583,74.9566,15.88,357.9,Monsoon,CGWB-IndiaWRIS-Standard
+2014-11-15,Punjab,Amritsar,Majitha,31.7583,74.9566,16.41,78.8,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2015-01-15,Punjab,Amritsar,Majitha,31.7583,74.9566,17.8,18.2,Winter,CGWB-IndiaWRIS-Standard
+2015-05-15,Punjab,Amritsar,Majitha,31.7583,74.9566,18.86,22.3,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2015-08-15,Punjab,Amritsar,Majitha,31.7583,74.9566,16.44,353.3,Monsoon,CGWB-IndiaWRIS-Standard
+2015-11-15,Punjab,Amritsar,Majitha,31.7583,74.9566,16.65,72.6,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2016-01-15,Punjab,Amritsar,Majitha,31.7583,74.9566,18.43,16.0,Winter,CGWB-IndiaWRIS-Standard
+2016-05-15,Punjab,Amritsar,Majitha,31.7583,74.9566,20.09,32.4,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2016-08-15,Punjab,Amritsar,Majitha,31.7583,74.9566,17.04,343.4,Monsoon,CGWB-IndiaWRIS-Standard
+2016-11-15,Punjab,Amritsar,Majitha,31.7583,74.9566,17.34,74.4,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2017-01-15,Punjab,Amritsar,Majitha,31.7583,74.9566,19.77,13.7,Winter,CGWB-IndiaWRIS-Standard
+2017-05-15,Punjab,Amritsar,Majitha,31.7583,74.9566,21.06,21.9,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2017-08-15,Punjab,Amritsar,Majitha,31.7583,74.9566,17.85,341.7,Monsoon,CGWB-IndiaWRIS-Standard
+2017-11-15,Punjab,Amritsar,Majitha,31.7583,74.9566,18.57,81.1,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2018-01-15,Punjab,Amritsar,Majitha,31.7583,74.9566,20.22,17.7,Winter,CGWB-IndiaWRIS-Standard
+2018-05-15,Punjab,Amritsar,Majitha,31.7583,74.9566,22.69,27.2,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2018-08-15,Punjab,Amritsar,Majitha,31.7583,74.9566,18.65,345.5,Monsoon,CGWB-IndiaWRIS-Standard
+2018-11-15,Punjab,Amritsar,Majitha,31.7583,74.9566,19.26,58.7,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2019-01-15,Punjab,Amritsar,Majitha,31.7583,74.9566,20.42,15.7,Winter,CGWB-IndiaWRIS-Standard
+2019-05-15,Punjab,Amritsar,Majitha,31.7583,74.9566,21.91,18.0,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2019-08-15,Punjab,Amritsar,Majitha,31.7583,74.9566,19.78,244.1,Monsoon,CGWB-IndiaWRIS-Standard
+2019-11-15,Punjab,Amritsar,Majitha,31.7583,74.9566,19.03,68.5,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2020-01-15,Punjab,Amritsar,Majitha,31.7583,74.9566,21.18,11.6,Winter,CGWB-IndiaWRIS-Standard
+2020-05-15,Punjab,Amritsar,Majitha,31.7583,74.9566,23.02,25.3,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2020-08-15,Punjab,Amritsar,Majitha,31.7583,74.9566,19.37,300.6,Monsoon,CGWB-IndiaWRIS-Standard
+2020-11-15,Punjab,Amritsar,Majitha,31.7583,74.9566,20.57,48.8,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2021-01-15,Punjab,Amritsar,Majitha,31.7583,74.9566,22.01,15.4,Winter,CGWB-IndiaWRIS-Standard
+2021-05-15,Punjab,Amritsar,Majitha,31.7583,74.9566,23.06,27.1,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2021-08-15,Punjab,Amritsar,Majitha,31.7583,74.9566,19.56,329.6,Monsoon,CGWB-IndiaWRIS-Standard
+2021-11-15,Punjab,Amritsar,Majitha,31.7583,74.9566,21.05,56.1,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2022-01-15,Punjab,Amritsar,Majitha,31.7583,74.9566,22.37,10.7,Winter,CGWB-IndiaWRIS-Standard
+2022-05-15,Punjab,Amritsar,Majitha,31.7583,74.9566,23.9,31.9,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2022-08-15,Punjab,Amritsar,Majitha,31.7583,74.9566,21.09,264.7,Monsoon,CGWB-IndiaWRIS-Standard
+2022-11-15,Punjab,Amritsar,Majitha,31.7583,74.9566,21.94,52.3,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2023-01-15,Punjab,Amritsar,Majitha,31.7583,74.9566,23.13,15.4,Winter,CGWB-IndiaWRIS-Standard
+2023-05-15,Punjab,Amritsar,Majitha,31.7583,74.9566,24.36,28.2,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2023-08-15,Punjab,Amritsar,Majitha,31.7583,74.9566,21.12,356.4,Monsoon,CGWB-IndiaWRIS-Standard
+2023-11-15,Punjab,Amritsar,Majitha,31.7583,74.9566,22.61,74.3,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2024-01-15,Punjab,Amritsar,Majitha,31.7583,74.9566,24.69,14.3,Winter,CGWB-IndiaWRIS-Standard
+2024-05-15,Punjab,Amritsar,Majitha,31.7583,74.9566,25.6,21.2,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2024-08-15,Punjab,Amritsar,Majitha,31.7583,74.9566,22.66,198.4,Monsoon,CGWB-IndiaWRIS-Standard
+2024-11-15,Punjab,Amritsar,Majitha,31.7583,74.9566,22.69,50.0,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2012-01-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,31.44,16.2,Winter,CGWB-IndiaWRIS-Standard
+2012-05-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,33.57,21.1,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2012-08-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,30.37,226.6,Monsoon,CGWB-IndiaWRIS-Standard
+2012-11-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,30.71,59.0,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2013-01-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,33.04,16.5,Winter,CGWB-IndiaWRIS-Standard
+2013-05-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,34.83,20.1,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2013-08-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,30.95,225.7,Monsoon,CGWB-IndiaWRIS-Standard
+2013-11-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,31.66,49.0,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2014-01-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,33.92,12.4,Winter,CGWB-IndiaWRIS-Standard
+2014-05-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,35.04,23.0,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2014-08-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,32.73,202.6,Monsoon,CGWB-IndiaWRIS-Standard
+2014-11-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,32.85,76.7,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2015-01-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,34.62,18.4,Winter,CGWB-IndiaWRIS-Standard
+2015-05-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,36.37,31.3,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2015-08-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,32.9,331.4,Monsoon,CGWB-IndiaWRIS-Standard
+2015-11-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,33.66,74.7,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2016-01-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,35.57,13.8,Winter,CGWB-IndiaWRIS-Standard
+2016-05-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,37.0,24.8,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2016-08-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,33.31,273.7,Monsoon,CGWB-IndiaWRIS-Standard
+2016-11-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,35.12,74.7,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2017-01-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,36.86,15.1,Winter,CGWB-IndiaWRIS-Standard
+2017-05-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,38.21,25.5,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2017-08-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,34.7,285.5,Monsoon,CGWB-IndiaWRIS-Standard
+2017-11-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,35.21,55.0,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2018-01-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,37.3,10.7,Winter,CGWB-IndiaWRIS-Standard
+2018-05-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,38.5,22.3,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2018-08-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,35.41,216.1,Monsoon,CGWB-IndiaWRIS-Standard
+2018-11-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,36.06,80.2,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2019-01-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,39.05,17.6,Winter,CGWB-IndiaWRIS-Standard
+2019-05-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,40.21,25.0,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2019-08-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,36.57,294.6,Monsoon,CGWB-IndiaWRIS-Standard
+2019-11-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,37.04,74.6,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2020-01-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,39.0,13.1,Winter,CGWB-IndiaWRIS-Standard
+2020-05-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,40.73,22.9,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2020-08-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,37.76,255.8,Monsoon,CGWB-IndiaWRIS-Standard
+2020-11-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,38.91,84.0,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2021-01-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,39.77,11.4,Winter,CGWB-IndiaWRIS-Standard
+2021-05-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,41.9,19.8,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2021-08-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,38.11,227.3,Monsoon,CGWB-IndiaWRIS-Standard
+2021-11-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,38.97,56.6,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2022-01-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,41.18,14.2,Winter,CGWB-IndiaWRIS-Standard
+2022-05-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,42.31,32.2,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2022-08-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,39.16,358.9,Monsoon,CGWB-IndiaWRIS-Standard
+2022-11-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,39.72,79.3,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2023-01-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,41.86,12.0,Winter,CGWB-IndiaWRIS-Standard
+2023-05-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,43.76,27.5,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2023-08-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,40.17,292.0,Monsoon,CGWB-IndiaWRIS-Standard
+2023-11-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,41.2,56.4,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2024-01-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,42.73,13.4,Winter,CGWB-IndiaWRIS-Standard
+2024-05-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,44.6,23.9,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2024-08-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,40.47,215.3,Monsoon,CGWB-IndiaWRIS-Standard
+2024-11-15,Rajasthan,Jodhpur,Mandore,26.3533,73.0425,41.86,69.3,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2012-01-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,7.02,11.5,Winter,CGWB-IndiaWRIS-Standard
+2012-05-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,9.24,25.7,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2012-08-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,4.75,212.5,Monsoon,CGWB-IndiaWRIS-Standard
+2012-11-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,5.4,64.5,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2013-01-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,6.99,17.1,Winter,CGWB-IndiaWRIS-Standard
+2013-05-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,8.85,24.6,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2013-08-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,3.98,273.2,Monsoon,CGWB-IndiaWRIS-Standard
+2013-11-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,5.01,76.1,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2014-01-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,7.03,16.7,Winter,CGWB-IndiaWRIS-Standard
+2014-05-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,9.64,24.1,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2014-08-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,4.81,202.5,Monsoon,CGWB-IndiaWRIS-Standard
+2014-11-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,5.53,80.7,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2015-01-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,8.14,16.4,Winter,CGWB-IndiaWRIS-Standard
+2015-05-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,9.19,30.9,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2015-08-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,5.15,207.2,Monsoon,CGWB-IndiaWRIS-Standard
+2015-11-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,6.36,65.7,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2016-01-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,7.66,15.1,Winter,CGWB-IndiaWRIS-Standard
+2016-05-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,9.28,27.7,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2016-08-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,4.69,208.0,Monsoon,CGWB-IndiaWRIS-Standard
+2016-11-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,6.0,46.0,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2017-01-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,7.15,13.6,Winter,CGWB-IndiaWRIS-Standard
+2017-05-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,9.3,29.1,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2017-08-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,4.57,225.3,Monsoon,CGWB-IndiaWRIS-Standard
+2017-11-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,6.24,49.3,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2018-01-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,8.16,12.9,Winter,CGWB-IndiaWRIS-Standard
+2018-05-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,10.01,17.8,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2018-08-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,5.4,300.9,Monsoon,CGWB-IndiaWRIS-Standard
+2018-11-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,5.91,60.4,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2019-01-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,7.75,16.0,Winter,CGWB-IndiaWRIS-Standard
+2019-05-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,9.79,29.1,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2019-08-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,5.34,203.0,Monsoon,CGWB-IndiaWRIS-Standard
+2019-11-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,7.05,83.3,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2020-01-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,7.76,19.3,Winter,CGWB-IndiaWRIS-Standard
+2020-05-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,10.32,26.5,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2020-08-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,5.83,332.4,Monsoon,CGWB-IndiaWRIS-Standard
+2020-11-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,6.59,71.1,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2021-01-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,7.98,18.9,Winter,CGWB-IndiaWRIS-Standard
+2021-05-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,9.83,20.9,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2021-08-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,5.05,269.8,Monsoon,CGWB-IndiaWRIS-Standard
+2021-11-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,5.85,69.4,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2022-01-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,8.15,18.5,Winter,CGWB-IndiaWRIS-Standard
+2022-05-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,10.14,27.2,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2022-08-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,5.84,340.7,Monsoon,CGWB-IndiaWRIS-Standard
+2022-11-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,6.45,78.5,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2023-01-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,8.29,17.3,Winter,CGWB-IndiaWRIS-Standard
+2023-05-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,10.46,24.4,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2023-08-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,5.83,326.4,Monsoon,CGWB-IndiaWRIS-Standard
+2023-11-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,7.03,71.1,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2024-01-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,8.53,19.4,Winter,CGWB-IndiaWRIS-Standard
+2024-05-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,10.03,31.6,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2024-08-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,5.92,333.4,Monsoon,CGWB-IndiaWRIS-Standard
+2024-11-15,Tamil Nadu,Madurai,Melur,10.0333,78.3333,6.67,53.8,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2012-01-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,4.7,13.5,Winter,CGWB-IndiaWRIS-Standard
+2012-05-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,5.81,29.9,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2012-08-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,2.02,299.7,Monsoon,CGWB-IndiaWRIS-Standard
+2012-11-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,3.29,73.1,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2013-01-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,4.6,10.8,Winter,CGWB-IndiaWRIS-Standard
+2013-05-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,6.19,28.5,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2013-08-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,2.5,337.8,Monsoon,CGWB-IndiaWRIS-Standard
+2013-11-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,4.22,76.9,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2014-01-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,5.14,12.4,Winter,CGWB-IndiaWRIS-Standard
+2014-05-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,6.44,19.2,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2014-08-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,2.64,285.2,Monsoon,CGWB-IndiaWRIS-Standard
+2014-11-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,3.53,82.0,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2015-01-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,5.08,13.3,Winter,CGWB-IndiaWRIS-Standard
+2015-05-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,6.38,25.1,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2015-08-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,3.03,272.4,Monsoon,CGWB-IndiaWRIS-Standard
+2015-11-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,3.72,65.6,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2016-01-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,5.61,11.8,Winter,CGWB-IndiaWRIS-Standard
+2016-05-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,6.41,17.9,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2016-08-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,3.15,229.9,Monsoon,CGWB-IndiaWRIS-Standard
+2016-11-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,3.28,71.8,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2017-01-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,4.71,18.3,Winter,CGWB-IndiaWRIS-Standard
+2017-05-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,7.18,20.2,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2017-08-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,3.12,354.7,Monsoon,CGWB-IndiaWRIS-Standard
+2017-11-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,3.87,72.1,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2018-01-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,5.82,18.3,Winter,CGWB-IndiaWRIS-Standard
+2018-05-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,6.54,26.1,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2018-08-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,3.25,232.2,Monsoon,CGWB-IndiaWRIS-Standard
+2018-11-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,4.16,71.2,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2019-01-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,5.6,11.5,Winter,CGWB-IndiaWRIS-Standard
+2019-05-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,6.21,27.4,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2019-08-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,2.89,342.3,Monsoon,CGWB-IndiaWRIS-Standard
+2019-11-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,3.91,76.0,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2020-01-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,5.64,18.4,Winter,CGWB-IndiaWRIS-Standard
+2020-05-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,6.82,23.6,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2020-08-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,3.38,331.7,Monsoon,CGWB-IndiaWRIS-Standard
+2020-11-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,3.41,75.2,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2021-01-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,5.02,17.9,Winter,CGWB-IndiaWRIS-Standard
+2021-05-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,7.19,19.3,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2021-08-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,2.95,250.5,Monsoon,CGWB-IndiaWRIS-Standard
+2021-11-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,3.9,59.8,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2022-01-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,5.73,14.0,Winter,CGWB-IndiaWRIS-Standard
+2022-05-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,6.46,24.2,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2022-08-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,2.84,234.2,Monsoon,CGWB-IndiaWRIS-Standard
+2022-11-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,3.48,48.4,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2023-01-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,5.8,16.1,Winter,CGWB-IndiaWRIS-Standard
+2023-05-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,7.16,24.5,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2023-08-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,3.46,283.2,Monsoon,CGWB-IndiaWRIS-Standard
+2023-11-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,3.88,64.2,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2024-01-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,4.79,15.7,Winter,CGWB-IndiaWRIS-Standard
+2024-05-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,6.28,25.5,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2024-08-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,3.65,332.6,Monsoon,CGWB-IndiaWRIS-Standard
+2024-11-15,Uttar Pradesh,Varanasi,Pindra,25.4833,82.85,4.24,73.5,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2012-01-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,28.4,14.8,Winter,CGWB-IndiaWRIS-Standard
+2012-05-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,30.67,19.0,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2012-08-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,24.23,225.1,Monsoon,CGWB-IndiaWRIS-Standard
+2012-11-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,26.2,62.4,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2013-01-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,29.91,16.2,Winter,CGWB-IndiaWRIS-Standard
+2013-05-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,31.0,18.2,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2013-08-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,26.96,280.5,Monsoon,CGWB-IndiaWRIS-Standard
+2013-11-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,27.16,78.9,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2014-01-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,30.1,11.1,Winter,CGWB-IndiaWRIS-Standard
+2014-05-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,32.76,27.1,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2014-08-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,27.58,354.0,Monsoon,CGWB-IndiaWRIS-Standard
+2014-11-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,28.63,67.9,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2015-01-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,32.1,14.6,Winter,CGWB-IndiaWRIS-Standard
+2015-05-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,33.27,25.7,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2015-08-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,28.61,357.5,Monsoon,CGWB-IndiaWRIS-Standard
+2015-11-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,30.07,80.8,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2016-01-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,32.74,11.1,Winter,CGWB-IndiaWRIS-Standard
+2016-05-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,34.58,22.3,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2016-08-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,29.55,215.9,Monsoon,CGWB-IndiaWRIS-Standard
+2016-11-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,31.26,72.7,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2017-01-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,34.05,17.1,Winter,CGWB-IndiaWRIS-Standard
+2017-05-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,36.01,29.6,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2017-08-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,30.57,322.1,Monsoon,CGWB-IndiaWRIS-Standard
+2017-11-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,31.86,77.0,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2018-01-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,34.83,13.8,Winter,CGWB-IndiaWRIS-Standard
+2018-05-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,37.04,29.1,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2018-08-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,32.15,340.2,Monsoon,CGWB-IndiaWRIS-Standard
+2018-11-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,33.09,62.2,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2019-01-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,36.23,11.4,Winter,CGWB-IndiaWRIS-Standard
+2019-05-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,38.38,31.0,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2019-08-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,33.52,249.8,Monsoon,CGWB-IndiaWRIS-Standard
+2019-11-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,34.27,80.4,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2020-01-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,37.15,19.1,Winter,CGWB-IndiaWRIS-Standard
+2020-05-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,39.15,26.1,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2020-08-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,33.87,245.3,Monsoon,CGWB-IndiaWRIS-Standard
+2020-11-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,36.09,58.3,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2021-01-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,38.55,17.6,Winter,CGWB-IndiaWRIS-Standard
+2021-05-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,40.58,29.3,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2021-08-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,35.26,205.7,Monsoon,CGWB-IndiaWRIS-Standard
+2021-11-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,36.15,66.9,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2022-01-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,39.58,13.7,Winter,CGWB-IndiaWRIS-Standard
+2022-05-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,41.35,19.3,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2022-08-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,36.5,299.9,Monsoon,CGWB-IndiaWRIS-Standard
+2022-11-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,37.36,49.4,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2023-01-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,40.43,11.2,Winter,CGWB-IndiaWRIS-Standard
+2023-05-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,42.32,29.8,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2023-08-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,37.3,210.3,Monsoon,CGWB-IndiaWRIS-Standard
+2023-11-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,38.74,84.0,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2024-01-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,40.93,17.8,Winter,CGWB-IndiaWRIS-Standard
+2024-05-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,43.11,31.7,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2024-08-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,38.31,326.6,Monsoon,CGWB-IndiaWRIS-Standard
+2024-11-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,39.69,67.3,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2012-01-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,12.9,19.4,Winter,CGWB-IndiaWRIS-Standard
+2012-05-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,15.69,31.4,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2012-08-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,10.34,283.5,Monsoon,CGWB-IndiaWRIS-Standard
+2012-11-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,11.37,69.8,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2013-01-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,13.75,11.6,Winter,CGWB-IndiaWRIS-Standard
+2013-05-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,16.09,29.9,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2013-08-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,10.57,202.1,Monsoon,CGWB-IndiaWRIS-Standard
+2013-11-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,12.05,57.3,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2014-01-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,13.8,11.3,Winter,CGWB-IndiaWRIS-Standard
+2014-05-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,16.13,31.6,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2014-08-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,10.08,262.7,Monsoon,CGWB-IndiaWRIS-Standard
+2014-11-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,12.3,62.9,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2015-01-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,14.62,18.8,Winter,CGWB-IndiaWRIS-Standard
+2015-05-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,17.87,25.0,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2015-08-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,11.15,259.9,Monsoon,CGWB-IndiaWRIS-Standard
+2015-11-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,12.49,79.7,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2016-01-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,14.97,17.6,Winter,CGWB-IndiaWRIS-Standard
+2016-05-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,17.51,22.1,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2016-08-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,11.46,225.2,Monsoon,CGWB-IndiaWRIS-Standard
+2016-11-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,12.66,72.6,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2017-01-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,15.29,16.3,Winter,CGWB-IndiaWRIS-Standard
+2017-05-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,17.8,29.8,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2017-08-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,11.91,297.9,Monsoon,CGWB-IndiaWRIS-Standard
+2017-11-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,13.61,75.3,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2018-01-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,15.68,14.1,Winter,CGWB-IndiaWRIS-Standard
+2018-05-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,17.74,19.7,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2018-08-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,12.11,200.3,Monsoon,CGWB-IndiaWRIS-Standard
+2018-11-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,13.65,50.8,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2019-01-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,16.1,19.2,Winter,CGWB-IndiaWRIS-Standard
+2019-05-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,18.79,24.0,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2019-08-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,12.74,269.8,Monsoon,CGWB-IndiaWRIS-Standard
+2019-11-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,13.43,49.6,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2020-01-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,16.06,16.1,Winter,CGWB-IndiaWRIS-Standard
+2020-05-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,19.21,27.3,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2020-08-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,13.05,205.8,Monsoon,CGWB-IndiaWRIS-Standard
+2020-11-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,15.04,84.3,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2021-01-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,16.93,19.4,Winter,CGWB-IndiaWRIS-Standard
+2021-05-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,19.28,21.1,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2021-08-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,13.31,312.3,Monsoon,CGWB-IndiaWRIS-Standard
+2021-11-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,14.81,47.9,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2022-01-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,17.34,17.8,Winter,CGWB-IndiaWRIS-Standard
+2022-05-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,19.8,26.7,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2022-08-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,14.25,284.5,Monsoon,CGWB-IndiaWRIS-Standard
+2022-11-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,14.8,62.1,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2023-01-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,17.2,13.8,Winter,CGWB-IndiaWRIS-Standard
+2023-05-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,20.12,23.7,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2023-08-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,14.51,325.2,Monsoon,CGWB-IndiaWRIS-Standard
+2023-11-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,15.99,45.9,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2024-01-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,17.88,10.7,Winter,CGWB-IndiaWRIS-Standard
+2024-05-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,19.69,21.4,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2024-08-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,14.53,285.9,Monsoon,CGWB-IndiaWRIS-Standard
+2024-11-15,Tamil Nadu,Coimbatore,Sulur,11.0267,77.1264,16.26,53.9,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2012-01-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,18.23,13.4,Winter,CGWB-IndiaWRIS-Standard
+2012-05-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,19.81,26.9,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2012-08-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,15.13,235.1,Monsoon,CGWB-IndiaWRIS-Standard
+2012-11-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,16.47,46.5,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2013-01-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,18.45,19.0,Winter,CGWB-IndiaWRIS-Standard
+2013-05-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,20.81,29.5,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2013-08-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,15.55,276.6,Monsoon,CGWB-IndiaWRIS-Standard
+2013-11-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,17.35,70.0,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2014-01-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,18.97,14.3,Winter,CGWB-IndiaWRIS-Standard
+2014-05-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,21.65,28.6,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2014-08-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,16.29,255.6,Monsoon,CGWB-IndiaWRIS-Standard
+2014-11-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,17.46,56.7,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2015-01-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,19.47,10.9,Winter,CGWB-IndiaWRIS-Standard
+2015-05-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,21.57,17.8,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2015-08-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,17.12,260.6,Monsoon,CGWB-IndiaWRIS-Standard
+2015-11-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,18.34,72.0,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2016-01-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,20.87,19.0,Winter,CGWB-IndiaWRIS-Standard
+2016-05-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,22.47,24.5,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2016-08-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,17.44,362.5,Monsoon,CGWB-IndiaWRIS-Standard
+2016-11-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,19.09,54.5,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2017-01-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,21.28,16.0,Winter,CGWB-IndiaWRIS-Standard
+2017-05-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,23.41,25.2,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2017-08-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,18.31,233.0,Monsoon,CGWB-IndiaWRIS-Standard
+2017-11-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,19.47,52.8,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2018-01-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,21.7,11.0,Winter,CGWB-IndiaWRIS-Standard
+2018-05-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,24.36,32.0,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2018-08-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,19.73,312.9,Monsoon,CGWB-IndiaWRIS-Standard
+2018-11-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,20.16,51.5,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2019-01-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,22.43,12.5,Winter,CGWB-IndiaWRIS-Standard
+2019-05-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,24.86,25.6,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2019-08-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,20.48,211.4,Monsoon,CGWB-IndiaWRIS-Standard
+2019-11-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,21.68,79.7,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2020-01-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,23.11,18.5,Winter,CGWB-IndiaWRIS-Standard
+2020-05-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,25.2,31.8,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2020-08-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,20.74,306.1,Monsoon,CGWB-IndiaWRIS-Standard
+2020-11-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,21.87,67.0,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2021-01-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,23.96,13.9,Winter,CGWB-IndiaWRIS-Standard
+2021-05-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,25.76,21.4,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2021-08-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,21.32,209.6,Monsoon,CGWB-IndiaWRIS-Standard
+2021-11-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,23.08,54.1,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2022-01-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,24.54,18.2,Winter,CGWB-IndiaWRIS-Standard
+2022-05-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,26.82,24.9,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2022-08-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,22.92,334.5,Monsoon,CGWB-IndiaWRIS-Standard
+2022-11-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,22.97,59.1,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2023-01-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,25.66,12.9,Winter,CGWB-IndiaWRIS-Standard
+2023-05-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,28.09,30.7,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2023-08-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,22.94,338.9,Monsoon,CGWB-IndiaWRIS-Standard
+2023-11-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,24.24,79.3,Post-Monsoon,CGWB-IndiaWRIS-Standard
+2024-01-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,26.41,16.8,Winter,CGWB-IndiaWRIS-Standard
+2024-05-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,28.32,27.7,Pre-Monsoon,CGWB-IndiaWRIS-Standard
+2024-08-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,23.92,222.6,Monsoon,CGWB-IndiaWRIS-Standard
+2024-11-15,Karnataka,Bengaluru Urban,Yelahanka,13.1007,77.5963,24.78,79.9,Post-Monsoon,CGWB-IndiaWRIS-Standard

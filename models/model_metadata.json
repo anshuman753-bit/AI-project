@@ -1,0 +1,45 @@
+{
+    "station_name": "Haveli",
+    "best_model_name": "Linear Regression",
+    "metrics": {
+        "Linear Regression": {
+            "MAE": 0.4103,
+            "MSE": 0.2386,
+            "RMSE": 0.4885,
+            "R2": 0.9635,
+            "MAPE": 5.97
+        },
+        "Random Forest Regressor": {
+            "MAE": 0.6401,
+            "MSE": 0.5254,
+            "RMSE": 0.7248,
+            "R2": 0.9196,
+            "MAPE": 9.22
+        },
+        "Gradient Boosting Regressor": {
+            "MAE": 0.6553,
+            "MSE": 0.5915,
+            "RMSE": 0.7691,
+            "R2": 0.9095,
+            "MAPE": 9.43
+        }
+    },
+    "train_size": 41,
+    "test_size": 11,
+    "split_date": "2022-05-15",
+    "feature_columns": [
+        "Year",
+        "Month",
+        "Quarter",
+        "DayOfYear",
+        "Time_Index",
+        "Month_Sin",
+        "Month_Cos",
+        "Lag_1",
+        "Lag_2",
+        "Lag_3",
+        "Lag_4",
+        "Rolling_Mean_3",
+        "Rolling_Std_3"
+    ]
+}

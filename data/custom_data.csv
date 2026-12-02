@@ -1,0 +1,641 @@
+Date,State,District,Station,Water_Level_MBGL,Season,Rainfall_MM,Latitude,Longitude,Data_Source
+2018-01-01,Uttar Pradesh,Agra,Agra,22.87,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-04-01,Uttar Pradesh,Agra,Agra,24.46,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-07-01,Uttar Pradesh,Agra,Agra,21.62,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-10-01,Uttar Pradesh,Agra,Agra,20.33,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-01-01,Uttar Pradesh,Agra,Agra,22.37,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-04-01,Uttar Pradesh,Agra,Agra,25.02,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-07-01,Uttar Pradesh,Agra,Agra,22.96,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-10-01,Uttar Pradesh,Agra,Agra,20.99,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-01-01,Uttar Pradesh,Agra,Agra,23.27,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-04-01,Uttar Pradesh,Agra,Agra,25.25,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-07-01,Uttar Pradesh,Agra,Agra,22.73,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-10-01,Uttar Pradesh,Agra,Agra,21.23,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-01-01,Uttar Pradesh,Agra,Agra,23.12,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-04-01,Uttar Pradesh,Agra,Agra,24.8,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-07-01,Uttar Pradesh,Agra,Agra,22.34,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-10-01,Uttar Pradesh,Agra,Agra,20.5,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-01-01,Uttar Pradesh,Agra,Agra,23.28,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-04-01,Uttar Pradesh,Agra,Agra,24.65,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-07-01,Uttar Pradesh,Agra,Agra,22.14,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-10-01,Uttar Pradesh,Agra,Agra,20.88,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-01-01,Uttar Pradesh,Agra,Agra,21.46,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-04-01,Uttar Pradesh,Agra,Agra,22.48,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-07-01,Uttar Pradesh,Agra,Agra,24.41,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-10-01,Uttar Pradesh,Agra,Agra,20.33,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-01-01,Uttar Pradesh,Agra,Agra,20.35,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-04-01,Uttar Pradesh,Agra,Agra,27.07,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-07-01,Uttar Pradesh,Agra,Agra,23.17,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-10-01,Uttar Pradesh,Agra,Agra,20.76,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-01-01,Uttar Pradesh,Agra,Agra,22.89,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-04-01,Uttar Pradesh,Agra,Agra,24.09,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-07-01,Uttar Pradesh,Agra,Agra,23.56,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-10-01,Uttar Pradesh,Agra,Agra,21.31,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-01-01,Gujarat,Ahmedabad,Ahmedabad,23.08,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-04-01,Gujarat,Ahmedabad,Ahmedabad,24.96,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-07-01,Gujarat,Ahmedabad,Ahmedabad,24.76,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-10-01,Gujarat,Ahmedabad,Ahmedabad,23.21,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-01-01,Gujarat,Ahmedabad,Ahmedabad,24.73,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-04-01,Gujarat,Ahmedabad,Ahmedabad,25.44,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-07-01,Gujarat,Ahmedabad,Ahmedabad,25.64,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-10-01,Gujarat,Ahmedabad,Ahmedabad,21.6,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-01-01,Gujarat,Ahmedabad,Ahmedabad,23.52,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-04-01,Gujarat,Ahmedabad,Ahmedabad,25.86,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-07-01,Gujarat,Ahmedabad,Ahmedabad,23.79,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-10-01,Gujarat,Ahmedabad,Ahmedabad,22.07,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-01-01,Gujarat,Ahmedabad,Ahmedabad,22.67,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-04-01,Gujarat,Ahmedabad,Ahmedabad,25.15,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-07-01,Gujarat,Ahmedabad,Ahmedabad,23.33,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-10-01,Gujarat,Ahmedabad,Ahmedabad,22.06,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-01-01,Gujarat,Ahmedabad,Ahmedabad,22.56,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-04-01,Gujarat,Ahmedabad,Ahmedabad,25.06,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-07-01,Gujarat,Ahmedabad,Ahmedabad,23.68,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-10-01,Gujarat,Ahmedabad,Ahmedabad,22.66,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-01-01,Gujarat,Ahmedabad,Ahmedabad,22.88,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-04-01,Gujarat,Ahmedabad,Ahmedabad,24.84,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-07-01,Gujarat,Ahmedabad,Ahmedabad,23.47,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-10-01,Gujarat,Ahmedabad,Ahmedabad,23.02,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-01-01,Gujarat,Ahmedabad,Ahmedabad,24.14,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-04-01,Gujarat,Ahmedabad,Ahmedabad,25.69,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-07-01,Gujarat,Ahmedabad,Ahmedabad,24.04,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-10-01,Gujarat,Ahmedabad,Ahmedabad,20.8,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-01-01,Gujarat,Ahmedabad,Ahmedabad,24.22,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-04-01,Gujarat,Ahmedabad,Ahmedabad,25.42,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-07-01,Gujarat,Ahmedabad,Ahmedabad,23.23,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-10-01,Gujarat,Ahmedabad,Ahmedabad,22.74,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-01-01,Punjab,Amritsar,Amritsar,24.57,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-04-01,Punjab,Amritsar,Amritsar,25.39,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-07-01,Punjab,Amritsar,Amritsar,24.15,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-10-01,Punjab,Amritsar,Amritsar,23.05,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-01-01,Punjab,Amritsar,Amritsar,24.68,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-04-01,Punjab,Amritsar,Amritsar,25.67,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-07-01,Punjab,Amritsar,Amritsar,23.81,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-10-01,Punjab,Amritsar,Amritsar,24.33,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-01-01,Punjab,Amritsar,Amritsar,25.34,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-04-01,Punjab,Amritsar,Amritsar,26.67,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-07-01,Punjab,Amritsar,Amritsar,24.35,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-10-01,Punjab,Amritsar,Amritsar,22.4,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-01-01,Punjab,Amritsar,Amritsar,24.03,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-04-01,Punjab,Amritsar,Amritsar,25.35,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-07-01,Punjab,Amritsar,Amritsar,26.05,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-10-01,Punjab,Amritsar,Amritsar,23.34,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-01-01,Punjab,Amritsar,Amritsar,25.58,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-04-01,Punjab,Amritsar,Amritsar,26.39,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-07-01,Punjab,Amritsar,Amritsar,24.82,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-10-01,Punjab,Amritsar,Amritsar,23.54,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-01-01,Punjab,Amritsar,Amritsar,24.57,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-04-01,Punjab,Amritsar,Amritsar,26.88,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-07-01,Punjab,Amritsar,Amritsar,23.96,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-10-01,Punjab,Amritsar,Amritsar,22.6,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-01-01,Punjab,Amritsar,Amritsar,24.88,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-04-01,Punjab,Amritsar,Amritsar,27.33,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-07-01,Punjab,Amritsar,Amritsar,24.36,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-10-01,Punjab,Amritsar,Amritsar,22.76,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-01-01,Punjab,Amritsar,Amritsar,23.95,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-04-01,Punjab,Amritsar,Amritsar,25.95,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-07-01,Punjab,Amritsar,Amritsar,24.5,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-10-01,Punjab,Amritsar,Amritsar,24.56,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-01-01,Karnataka,Bengaluru Urban,Bengaluru,15.45,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-04-01,Karnataka,Bengaluru Urban,Bengaluru,18.46,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-07-01,Karnataka,Bengaluru Urban,Bengaluru,17.64,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-10-01,Karnataka,Bengaluru Urban,Bengaluru,14.94,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-01-01,Karnataka,Bengaluru Urban,Bengaluru,16.43,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-04-01,Karnataka,Bengaluru Urban,Bengaluru,19.29,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-07-01,Karnataka,Bengaluru Urban,Bengaluru,17.43,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-10-01,Karnataka,Bengaluru Urban,Bengaluru,14.82,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-01-01,Karnataka,Bengaluru Urban,Bengaluru,17.47,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-04-01,Karnataka,Bengaluru Urban,Bengaluru,18.17,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-07-01,Karnataka,Bengaluru Urban,Bengaluru,16.47,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-10-01,Karnataka,Bengaluru Urban,Bengaluru,15.03,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-01-01,Karnataka,Bengaluru Urban,Bengaluru,16.7,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-04-01,Karnataka,Bengaluru Urban,Bengaluru,18.97,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-07-01,Karnataka,Bengaluru Urban,Bengaluru,16.13,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-10-01,Karnataka,Bengaluru Urban,Bengaluru,15.29,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-01-01,Karnataka,Bengaluru Urban,Bengaluru,16.91,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-04-01,Karnataka,Bengaluru Urban,Bengaluru,18.71,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-07-01,Karnataka,Bengaluru Urban,Bengaluru,16.45,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-10-01,Karnataka,Bengaluru Urban,Bengaluru,15.55,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-01-01,Karnataka,Bengaluru Urban,Bengaluru,15.68,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-04-01,Karnataka,Bengaluru Urban,Bengaluru,20.18,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-07-01,Karnataka,Bengaluru Urban,Bengaluru,16.46,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-10-01,Karnataka,Bengaluru Urban,Bengaluru,14.8,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-01-01,Karnataka,Bengaluru Urban,Bengaluru,17.59,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-04-01,Karnataka,Bengaluru Urban,Bengaluru,19.02,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-07-01,Karnataka,Bengaluru Urban,Bengaluru,17.07,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-10-01,Karnataka,Bengaluru Urban,Bengaluru,16.71,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-01-01,Karnataka,Bengaluru Urban,Bengaluru,16.75,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-04-01,Karnataka,Bengaluru Urban,Bengaluru,18.44,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-07-01,Karnataka,Bengaluru Urban,Bengaluru,16.74,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-10-01,Karnataka,Bengaluru Urban,Bengaluru,16.85,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-01-01,Tamil Nadu,Chennai,Chennai,4.21,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-04-01,Tamil Nadu,Chennai,Chennai,6.71,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-07-01,Tamil Nadu,Chennai,Chennai,4.17,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-10-01,Tamil Nadu,Chennai,Chennai,2.95,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-01-01,Tamil Nadu,Chennai,Chennai,4.85,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-04-01,Tamil Nadu,Chennai,Chennai,7.22,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-07-01,Tamil Nadu,Chennai,Chennai,5.04,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-10-01,Tamil Nadu,Chennai,Chennai,3.25,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-01-01,Tamil Nadu,Chennai,Chennai,5.08,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-04-01,Tamil Nadu,Chennai,Chennai,6.01,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-07-01,Tamil Nadu,Chennai,Chennai,5.21,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-10-01,Tamil Nadu,Chennai,Chennai,3.1,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-01-01,Tamil Nadu,Chennai,Chennai,4.61,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-04-01,Tamil Nadu,Chennai,Chennai,6.08,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-07-01,Tamil Nadu,Chennai,Chennai,4.15,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-10-01,Tamil Nadu,Chennai,Chennai,2.57,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-01-01,Tamil Nadu,Chennai,Chennai,4.27,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-04-01,Tamil Nadu,Chennai,Chennai,6.2,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-07-01,Tamil Nadu,Chennai,Chennai,4.06,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-10-01,Tamil Nadu,Chennai,Chennai,3.59,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-01-01,Tamil Nadu,Chennai,Chennai,2.97,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-04-01,Tamil Nadu,Chennai,Chennai,6.84,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-07-01,Tamil Nadu,Chennai,Chennai,6.3,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-10-01,Tamil Nadu,Chennai,Chennai,3.96,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-01-01,Tamil Nadu,Chennai,Chennai,4.51,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-04-01,Tamil Nadu,Chennai,Chennai,6.57,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-07-01,Tamil Nadu,Chennai,Chennai,3.38,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-10-01,Tamil Nadu,Chennai,Chennai,2.46,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-01-01,Tamil Nadu,Chennai,Chennai,6.03,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-04-01,Tamil Nadu,Chennai,Chennai,5.44,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-07-01,Tamil Nadu,Chennai,Chennai,4.96,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-10-01,Tamil Nadu,Chennai,Chennai,3.81,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-01-01,Delhi,New Delhi,Delhi Ridge,12.05,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-04-01,Delhi,New Delhi,Delhi Ridge,14.27,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-07-01,Delhi,New Delhi,Delhi Ridge,11.44,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-10-01,Delhi,New Delhi,Delhi Ridge,10.78,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-01-01,Delhi,New Delhi,Delhi Ridge,13.66,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-04-01,Delhi,New Delhi,Delhi Ridge,14.9,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-07-01,Delhi,New Delhi,Delhi Ridge,12.57,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-10-01,Delhi,New Delhi,Delhi Ridge,10.01,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-01-01,Delhi,New Delhi,Delhi Ridge,13.26,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-04-01,Delhi,New Delhi,Delhi Ridge,12.84,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-07-01,Delhi,New Delhi,Delhi Ridge,11.96,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-10-01,Delhi,New Delhi,Delhi Ridge,10.6,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-01-01,Delhi,New Delhi,Delhi Ridge,11.15,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-04-01,Delhi,New Delhi,Delhi Ridge,14.1,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-07-01,Delhi,New Delhi,Delhi Ridge,13.19,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-10-01,Delhi,New Delhi,Delhi Ridge,10.53,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-01-01,Delhi,New Delhi,Delhi Ridge,12.72,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-04-01,Delhi,New Delhi,Delhi Ridge,15.22,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-07-01,Delhi,New Delhi,Delhi Ridge,12.84,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-10-01,Delhi,New Delhi,Delhi Ridge,11.8,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-01-01,Delhi,New Delhi,Delhi Ridge,13.35,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-04-01,Delhi,New Delhi,Delhi Ridge,14.17,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-07-01,Delhi,New Delhi,Delhi Ridge,12.58,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-10-01,Delhi,New Delhi,Delhi Ridge,10.03,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-01-01,Delhi,New Delhi,Delhi Ridge,13.71,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-04-01,Delhi,New Delhi,Delhi Ridge,14.72,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-07-01,Delhi,New Delhi,Delhi Ridge,12.98,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-10-01,Delhi,New Delhi,Delhi Ridge,8.64,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-01-01,Delhi,New Delhi,Delhi Ridge,11.12,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-04-01,Delhi,New Delhi,Delhi Ridge,15.05,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-07-01,Delhi,New Delhi,Delhi Ridge,11.01,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-10-01,Delhi,New Delhi,Delhi Ridge,11.51,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-01-01,Haryana,Gurugram,Gurugram,5.29,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-04-01,Haryana,Gurugram,Gurugram,7.98,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-07-01,Haryana,Gurugram,Gurugram,4.86,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-10-01,Haryana,Gurugram,Gurugram,3.92,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-01-01,Haryana,Gurugram,Gurugram,6.06,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-04-01,Haryana,Gurugram,Gurugram,7.18,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-07-01,Haryana,Gurugram,Gurugram,5.89,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-10-01,Haryana,Gurugram,Gurugram,3.22,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-01-01,Haryana,Gurugram,Gurugram,5.84,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-04-01,Haryana,Gurugram,Gurugram,6.98,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-07-01,Haryana,Gurugram,Gurugram,5.08,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-10-01,Haryana,Gurugram,Gurugram,4.84,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-01-01,Haryana,Gurugram,Gurugram,5.34,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-04-01,Haryana,Gurugram,Gurugram,7.46,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-07-01,Haryana,Gurugram,Gurugram,4.05,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-10-01,Haryana,Gurugram,Gurugram,4.98,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-01-01,Haryana,Gurugram,Gurugram,5.99,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-04-01,Haryana,Gurugram,Gurugram,6.93,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-07-01,Haryana,Gurugram,Gurugram,5.61,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-10-01,Haryana,Gurugram,Gurugram,4.95,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-01-01,Haryana,Gurugram,Gurugram,6.39,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-04-01,Haryana,Gurugram,Gurugram,8.44,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-07-01,Haryana,Gurugram,Gurugram,6.44,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-10-01,Haryana,Gurugram,Gurugram,4.15,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-01-01,Haryana,Gurugram,Gurugram,5.95,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-04-01,Haryana,Gurugram,Gurugram,7.25,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-07-01,Haryana,Gurugram,Gurugram,6.45,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-10-01,Haryana,Gurugram,Gurugram,4.82,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-01-01,Haryana,Gurugram,Gurugram,6.76,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-04-01,Haryana,Gurugram,Gurugram,8.31,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-07-01,Haryana,Gurugram,Gurugram,6.47,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-10-01,Haryana,Gurugram,Gurugram,4.8,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-01-01,Haryana,Hisar,Hisar,20.45,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-04-01,Haryana,Hisar,Hisar,22.35,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-07-01,Haryana,Hisar,Hisar,20.22,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-10-01,Haryana,Hisar,Hisar,19.18,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-01-01,Haryana,Hisar,Hisar,20.54,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-04-01,Haryana,Hisar,Hisar,22.08,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-07-01,Haryana,Hisar,Hisar,20.63,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-10-01,Haryana,Hisar,Hisar,18.83,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-01-01,Haryana,Hisar,Hisar,22.14,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-04-01,Haryana,Hisar,Hisar,21.66,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-07-01,Haryana,Hisar,Hisar,19.8,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-10-01,Haryana,Hisar,Hisar,19.34,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-01-01,Haryana,Hisar,Hisar,19.77,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-04-01,Haryana,Hisar,Hisar,21.1,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-07-01,Haryana,Hisar,Hisar,19.95,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-10-01,Haryana,Hisar,Hisar,20.8,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-01-01,Haryana,Hisar,Hisar,19.99,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-04-01,Haryana,Hisar,Hisar,21.33,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-07-01,Haryana,Hisar,Hisar,22.0,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-10-01,Haryana,Hisar,Hisar,18.02,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-01-01,Haryana,Hisar,Hisar,23.13,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-04-01,Haryana,Hisar,Hisar,21.4,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-07-01,Haryana,Hisar,Hisar,21.29,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-10-01,Haryana,Hisar,Hisar,18.67,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-01-01,Haryana,Hisar,Hisar,21.89,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-04-01,Haryana,Hisar,Hisar,21.89,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-07-01,Haryana,Hisar,Hisar,19.9,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-10-01,Haryana,Hisar,Hisar,18.49,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-01-01,Haryana,Hisar,Hisar,20.16,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-04-01,Haryana,Hisar,Hisar,22.96,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-07-01,Haryana,Hisar,Hisar,20.48,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-10-01,Haryana,Hisar,Hisar,19.63,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-01-01,Telangana,Hyderabad,Hyderabad,23.33,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-04-01,Telangana,Hyderabad,Hyderabad,25.36,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-07-01,Telangana,Hyderabad,Hyderabad,24.65,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-10-01,Telangana,Hyderabad,Hyderabad,21.17,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-01-01,Telangana,Hyderabad,Hyderabad,23.43,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-04-01,Telangana,Hyderabad,Hyderabad,24.3,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-07-01,Telangana,Hyderabad,Hyderabad,23.21,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-10-01,Telangana,Hyderabad,Hyderabad,23.43,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-01-01,Telangana,Hyderabad,Hyderabad,23.27,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-04-01,Telangana,Hyderabad,Hyderabad,24.24,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-07-01,Telangana,Hyderabad,Hyderabad,23.01,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-10-01,Telangana,Hyderabad,Hyderabad,21.34,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-01-01,Telangana,Hyderabad,Hyderabad,24.03,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-04-01,Telangana,Hyderabad,Hyderabad,25.52,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-07-01,Telangana,Hyderabad,Hyderabad,24.25,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-10-01,Telangana,Hyderabad,Hyderabad,22.85,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-01-01,Telangana,Hyderabad,Hyderabad,22.4,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-04-01,Telangana,Hyderabad,Hyderabad,26.27,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-07-01,Telangana,Hyderabad,Hyderabad,23.42,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-10-01,Telangana,Hyderabad,Hyderabad,22.95,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-01-01,Telangana,Hyderabad,Hyderabad,25.18,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-04-01,Telangana,Hyderabad,Hyderabad,26.41,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-07-01,Telangana,Hyderabad,Hyderabad,22.9,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-10-01,Telangana,Hyderabad,Hyderabad,21.25,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-01-01,Telangana,Hyderabad,Hyderabad,23.17,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-04-01,Telangana,Hyderabad,Hyderabad,24.96,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-07-01,Telangana,Hyderabad,Hyderabad,24.3,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-10-01,Telangana,Hyderabad,Hyderabad,21.61,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-01-01,Telangana,Hyderabad,Hyderabad,23.98,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-04-01,Telangana,Hyderabad,Hyderabad,25.64,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-07-01,Telangana,Hyderabad,Hyderabad,24.52,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-10-01,Telangana,Hyderabad,Hyderabad,20.72,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-01-01,Rajasthan,Jaipur,Jaipur,5.57,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-04-01,Rajasthan,Jaipur,Jaipur,8.67,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-07-01,Rajasthan,Jaipur,Jaipur,7.12,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-10-01,Rajasthan,Jaipur,Jaipur,5.55,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-01-01,Rajasthan,Jaipur,Jaipur,6.51,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-04-01,Rajasthan,Jaipur,Jaipur,7.62,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-07-01,Rajasthan,Jaipur,Jaipur,5.87,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-10-01,Rajasthan,Jaipur,Jaipur,3.5,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-01-01,Rajasthan,Jaipur,Jaipur,5.84,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-04-01,Rajasthan,Jaipur,Jaipur,6.42,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-07-01,Rajasthan,Jaipur,Jaipur,4.96,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-10-01,Rajasthan,Jaipur,Jaipur,5.1,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-01-01,Rajasthan,Jaipur,Jaipur,6.36,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-04-01,Rajasthan,Jaipur,Jaipur,8.37,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-07-01,Rajasthan,Jaipur,Jaipur,6.71,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-10-01,Rajasthan,Jaipur,Jaipur,4.88,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-01-01,Rajasthan,Jaipur,Jaipur,6.61,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-04-01,Rajasthan,Jaipur,Jaipur,8.44,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-07-01,Rajasthan,Jaipur,Jaipur,6.48,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-10-01,Rajasthan,Jaipur,Jaipur,4.48,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-01-01,Rajasthan,Jaipur,Jaipur,6.17,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-04-01,Rajasthan,Jaipur,Jaipur,7.42,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-07-01,Rajasthan,Jaipur,Jaipur,7.2,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-10-01,Rajasthan,Jaipur,Jaipur,4.97,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-01-01,Rajasthan,Jaipur,Jaipur,5.87,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-04-01,Rajasthan,Jaipur,Jaipur,9.34,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-07-01,Rajasthan,Jaipur,Jaipur,5.25,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-10-01,Rajasthan,Jaipur,Jaipur,4.19,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-01-01,Rajasthan,Jaipur,Jaipur,7.2,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-04-01,Rajasthan,Jaipur,Jaipur,10.17,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-07-01,Rajasthan,Jaipur,Jaipur,6.41,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-10-01,Rajasthan,Jaipur,Jaipur,4.36,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-01-01,Punjab,Jalandhar,Jalandhar City,14.29,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-04-01,Punjab,Jalandhar,Jalandhar City,15.58,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-07-01,Punjab,Jalandhar,Jalandhar City,14.26,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-10-01,Punjab,Jalandhar,Jalandhar City,12.31,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-01-01,Punjab,Jalandhar,Jalandhar City,13.92,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-04-01,Punjab,Jalandhar,Jalandhar City,14.65,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-07-01,Punjab,Jalandhar,Jalandhar City,13.26,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-10-01,Punjab,Jalandhar,Jalandhar City,11.97,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-01-01,Punjab,Jalandhar,Jalandhar City,14.79,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-04-01,Punjab,Jalandhar,Jalandhar City,16.35,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-07-01,Punjab,Jalandhar,Jalandhar City,13.93,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-10-01,Punjab,Jalandhar,Jalandhar City,12.01,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-01-01,Punjab,Jalandhar,Jalandhar City,12.99,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-04-01,Punjab,Jalandhar,Jalandhar City,15.72,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-07-01,Punjab,Jalandhar,Jalandhar City,12.9,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-10-01,Punjab,Jalandhar,Jalandhar City,12.46,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-01-01,Punjab,Jalandhar,Jalandhar City,14.14,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-04-01,Punjab,Jalandhar,Jalandhar City,15.76,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-07-01,Punjab,Jalandhar,Jalandhar City,13.8,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-10-01,Punjab,Jalandhar,Jalandhar City,12.91,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-01-01,Punjab,Jalandhar,Jalandhar City,14.23,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-04-01,Punjab,Jalandhar,Jalandhar City,14.46,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-07-01,Punjab,Jalandhar,Jalandhar City,13.14,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-10-01,Punjab,Jalandhar,Jalandhar City,11.91,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-01-01,Punjab,Jalandhar,Jalandhar City,14.36,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-04-01,Punjab,Jalandhar,Jalandhar City,16.15,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-07-01,Punjab,Jalandhar,Jalandhar City,15.42,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-10-01,Punjab,Jalandhar,Jalandhar City,14.6,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-01-01,Punjab,Jalandhar,Jalandhar City,14.73,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-04-01,Punjab,Jalandhar,Jalandhar City,16.11,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-07-01,Punjab,Jalandhar,Jalandhar City,13.74,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-10-01,Punjab,Jalandhar,Jalandhar City,12.56,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-01-01,Rajasthan,Jodhpur,Jodhpur,14.07,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-04-01,Rajasthan,Jodhpur,Jodhpur,16.32,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-07-01,Rajasthan,Jodhpur,Jodhpur,13.49,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-10-01,Rajasthan,Jodhpur,Jodhpur,12.81,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-01-01,Rajasthan,Jodhpur,Jodhpur,13.68,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-04-01,Rajasthan,Jodhpur,Jodhpur,17.04,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-07-01,Rajasthan,Jodhpur,Jodhpur,14.12,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-10-01,Rajasthan,Jodhpur,Jodhpur,11.77,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-01-01,Rajasthan,Jodhpur,Jodhpur,14.22,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-04-01,Rajasthan,Jodhpur,Jodhpur,16.45,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-07-01,Rajasthan,Jodhpur,Jodhpur,15.02,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-10-01,Rajasthan,Jodhpur,Jodhpur,13.8,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-01-01,Rajasthan,Jodhpur,Jodhpur,14.08,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-04-01,Rajasthan,Jodhpur,Jodhpur,16.94,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-07-01,Rajasthan,Jodhpur,Jodhpur,12.9,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-10-01,Rajasthan,Jodhpur,Jodhpur,11.73,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-01-01,Rajasthan,Jodhpur,Jodhpur,13.8,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-04-01,Rajasthan,Jodhpur,Jodhpur,15.93,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-07-01,Rajasthan,Jodhpur,Jodhpur,15.27,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-10-01,Rajasthan,Jodhpur,Jodhpur,11.92,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-01-01,Rajasthan,Jodhpur,Jodhpur,14.47,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-04-01,Rajasthan,Jodhpur,Jodhpur,15.54,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-07-01,Rajasthan,Jodhpur,Jodhpur,15.15,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-10-01,Rajasthan,Jodhpur,Jodhpur,12.53,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-01-01,Rajasthan,Jodhpur,Jodhpur,14.27,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-04-01,Rajasthan,Jodhpur,Jodhpur,17.94,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-07-01,Rajasthan,Jodhpur,Jodhpur,15.03,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-10-01,Rajasthan,Jodhpur,Jodhpur,12.99,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-01-01,Rajasthan,Jodhpur,Jodhpur,14.05,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-04-01,Rajasthan,Jodhpur,Jodhpur,15.96,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-07-01,Rajasthan,Jodhpur,Jodhpur,13.35,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-10-01,Rajasthan,Jodhpur,Jodhpur,15.1,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-01-01,Haryana,Karnal,Karnal,26.73,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-04-01,Haryana,Karnal,Karnal,28.2,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-07-01,Haryana,Karnal,Karnal,27.59,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-10-01,Haryana,Karnal,Karnal,26.19,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-01-01,Haryana,Karnal,Karnal,27.64,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-04-01,Haryana,Karnal,Karnal,29.4,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-07-01,Haryana,Karnal,Karnal,26.11,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-10-01,Haryana,Karnal,Karnal,26.37,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-01-01,Haryana,Karnal,Karnal,28.22,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-04-01,Haryana,Karnal,Karnal,29.76,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-07-01,Haryana,Karnal,Karnal,28.22,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-10-01,Haryana,Karnal,Karnal,25.96,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-01-01,Haryana,Karnal,Karnal,28.0,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-04-01,Haryana,Karnal,Karnal,28.94,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-07-01,Haryana,Karnal,Karnal,27.49,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-10-01,Haryana,Karnal,Karnal,25.7,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-01-01,Haryana,Karnal,Karnal,28.44,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-04-01,Haryana,Karnal,Karnal,28.76,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-07-01,Haryana,Karnal,Karnal,28.54,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-10-01,Haryana,Karnal,Karnal,26.74,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-01-01,Haryana,Karnal,Karnal,28.59,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-04-01,Haryana,Karnal,Karnal,30.19,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-07-01,Haryana,Karnal,Karnal,26.61,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-10-01,Haryana,Karnal,Karnal,25.93,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-01-01,Haryana,Karnal,Karnal,27.67,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-04-01,Haryana,Karnal,Karnal,29.16,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-07-01,Haryana,Karnal,Karnal,27.15,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-10-01,Haryana,Karnal,Karnal,26.11,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-01-01,Haryana,Karnal,Karnal,27.52,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-04-01,Haryana,Karnal,Karnal,30.56,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-07-01,Haryana,Karnal,Karnal,27.63,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-10-01,Haryana,Karnal,Karnal,25.42,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-01-01,Kerala,Ernakulam,Kochi,17.33,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-04-01,Kerala,Ernakulam,Kochi,21.25,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-07-01,Kerala,Ernakulam,Kochi,19.63,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-10-01,Kerala,Ernakulam,Kochi,17.7,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-01-01,Kerala,Ernakulam,Kochi,19.05,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-04-01,Kerala,Ernakulam,Kochi,20.02,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-07-01,Kerala,Ernakulam,Kochi,19.24,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-10-01,Kerala,Ernakulam,Kochi,16.42,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-01-01,Kerala,Ernakulam,Kochi,18.97,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-04-01,Kerala,Ernakulam,Kochi,19.93,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-07-01,Kerala,Ernakulam,Kochi,19.04,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-10-01,Kerala,Ernakulam,Kochi,18.12,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-01-01,Kerala,Ernakulam,Kochi,18.67,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-04-01,Kerala,Ernakulam,Kochi,20.09,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-07-01,Kerala,Ernakulam,Kochi,18.95,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-10-01,Kerala,Ernakulam,Kochi,16.61,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-01-01,Kerala,Ernakulam,Kochi,17.88,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-04-01,Kerala,Ernakulam,Kochi,21.55,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-07-01,Kerala,Ernakulam,Kochi,19.18,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-10-01,Kerala,Ernakulam,Kochi,17.09,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-01-01,Kerala,Ernakulam,Kochi,18.82,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-04-01,Kerala,Ernakulam,Kochi,19.73,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-07-01,Kerala,Ernakulam,Kochi,19.51,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-10-01,Kerala,Ernakulam,Kochi,16.74,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-01-01,Kerala,Ernakulam,Kochi,19.57,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-04-01,Kerala,Ernakulam,Kochi,21.81,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-07-01,Kerala,Ernakulam,Kochi,19.72,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-10-01,Kerala,Ernakulam,Kochi,17.63,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-01-01,Kerala,Ernakulam,Kochi,19.21,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-04-01,Kerala,Ernakulam,Kochi,21.0,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-07-01,Kerala,Ernakulam,Kochi,19.23,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-10-01,Kerala,Ernakulam,Kochi,17.61,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-01-01,West Bengal,Kolkata,Kolkata,8.03,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-04-01,West Bengal,Kolkata,Kolkata,10.26,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-07-01,West Bengal,Kolkata,Kolkata,8.51,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-10-01,West Bengal,Kolkata,Kolkata,7.68,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-01-01,West Bengal,Kolkata,Kolkata,8.44,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-04-01,West Bengal,Kolkata,Kolkata,10.53,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-07-01,West Bengal,Kolkata,Kolkata,8.23,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-10-01,West Bengal,Kolkata,Kolkata,7.93,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-01-01,West Bengal,Kolkata,Kolkata,7.98,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-04-01,West Bengal,Kolkata,Kolkata,10.68,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-07-01,West Bengal,Kolkata,Kolkata,8.85,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-10-01,West Bengal,Kolkata,Kolkata,7.56,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-01-01,West Bengal,Kolkata,Kolkata,7.51,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-04-01,West Bengal,Kolkata,Kolkata,10.64,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-07-01,West Bengal,Kolkata,Kolkata,9.58,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-10-01,West Bengal,Kolkata,Kolkata,8.86,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-01-01,West Bengal,Kolkata,Kolkata,9.15,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-04-01,West Bengal,Kolkata,Kolkata,11.1,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-07-01,West Bengal,Kolkata,Kolkata,9.02,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-10-01,West Bengal,Kolkata,Kolkata,7.18,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-01-01,West Bengal,Kolkata,Kolkata,8.46,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-04-01,West Bengal,Kolkata,Kolkata,10.49,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-07-01,West Bengal,Kolkata,Kolkata,8.76,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-10-01,West Bengal,Kolkata,Kolkata,8.12,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-01-01,West Bengal,Kolkata,Kolkata,7.32,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-04-01,West Bengal,Kolkata,Kolkata,9.74,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-07-01,West Bengal,Kolkata,Kolkata,9.05,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-10-01,West Bengal,Kolkata,Kolkata,7.8,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-01-01,West Bengal,Kolkata,Kolkata,8.38,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-04-01,West Bengal,Kolkata,Kolkata,10.44,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-07-01,West Bengal,Kolkata,Kolkata,10.29,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-10-01,West Bengal,Kolkata,Kolkata,6.23,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-01-01,Uttar Pradesh,Lucknow,Lucknow,22.18,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-04-01,Uttar Pradesh,Lucknow,Lucknow,23.17,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-07-01,Uttar Pradesh,Lucknow,Lucknow,22.16,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-10-01,Uttar Pradesh,Lucknow,Lucknow,20.17,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-01-01,Uttar Pradesh,Lucknow,Lucknow,21.97,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-04-01,Uttar Pradesh,Lucknow,Lucknow,24.07,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-07-01,Uttar Pradesh,Lucknow,Lucknow,21.28,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-10-01,Uttar Pradesh,Lucknow,Lucknow,18.89,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-01-01,Uttar Pradesh,Lucknow,Lucknow,22.35,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-04-01,Uttar Pradesh,Lucknow,Lucknow,24.15,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-07-01,Uttar Pradesh,Lucknow,Lucknow,23.14,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-10-01,Uttar Pradesh,Lucknow,Lucknow,19.75,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-01-01,Uttar Pradesh,Lucknow,Lucknow,21.78,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-04-01,Uttar Pradesh,Lucknow,Lucknow,24.1,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-07-01,Uttar Pradesh,Lucknow,Lucknow,22.16,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-10-01,Uttar Pradesh,Lucknow,Lucknow,20.26,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-01-01,Uttar Pradesh,Lucknow,Lucknow,22.5,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-04-01,Uttar Pradesh,Lucknow,Lucknow,23.58,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-07-01,Uttar Pradesh,Lucknow,Lucknow,21.02,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-10-01,Uttar Pradesh,Lucknow,Lucknow,20.0,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-01-01,Uttar Pradesh,Lucknow,Lucknow,23.27,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-04-01,Uttar Pradesh,Lucknow,Lucknow,22.93,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-07-01,Uttar Pradesh,Lucknow,Lucknow,22.67,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-10-01,Uttar Pradesh,Lucknow,Lucknow,21.06,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-01-01,Uttar Pradesh,Lucknow,Lucknow,22.76,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-04-01,Uttar Pradesh,Lucknow,Lucknow,24.62,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-07-01,Uttar Pradesh,Lucknow,Lucknow,23.23,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-10-01,Uttar Pradesh,Lucknow,Lucknow,21.8,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-01-01,Uttar Pradesh,Lucknow,Lucknow,21.58,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-04-01,Uttar Pradesh,Lucknow,Lucknow,25.1,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-07-01,Uttar Pradesh,Lucknow,Lucknow,21.64,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-10-01,Uttar Pradesh,Lucknow,Lucknow,21.05,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-01-01,Punjab,Ludhiana,Ludhiana Urban,21.91,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-04-01,Punjab,Ludhiana,Ludhiana Urban,23.85,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-07-01,Punjab,Ludhiana,Ludhiana Urban,22.12,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-10-01,Punjab,Ludhiana,Ludhiana Urban,20.99,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-01-01,Punjab,Ludhiana,Ludhiana Urban,22.58,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-04-01,Punjab,Ludhiana,Ludhiana Urban,23.82,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-07-01,Punjab,Ludhiana,Ludhiana Urban,21.82,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-10-01,Punjab,Ludhiana,Ludhiana Urban,21.53,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-01-01,Punjab,Ludhiana,Ludhiana Urban,21.69,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-04-01,Punjab,Ludhiana,Ludhiana Urban,24.32,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-07-01,Punjab,Ludhiana,Ludhiana Urban,22.78,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-10-01,Punjab,Ludhiana,Ludhiana Urban,21.23,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-01-01,Punjab,Ludhiana,Ludhiana Urban,22.56,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-04-01,Punjab,Ludhiana,Ludhiana Urban,24.45,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-07-01,Punjab,Ludhiana,Ludhiana Urban,22.28,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-10-01,Punjab,Ludhiana,Ludhiana Urban,21.61,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-01-01,Punjab,Ludhiana,Ludhiana Urban,22.64,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-04-01,Punjab,Ludhiana,Ludhiana Urban,23.72,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-07-01,Punjab,Ludhiana,Ludhiana Urban,23.1,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-10-01,Punjab,Ludhiana,Ludhiana Urban,21.83,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-01-01,Punjab,Ludhiana,Ludhiana Urban,22.54,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-04-01,Punjab,Ludhiana,Ludhiana Urban,24.85,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-07-01,Punjab,Ludhiana,Ludhiana Urban,23.26,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-10-01,Punjab,Ludhiana,Ludhiana Urban,20.0,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-01-01,Punjab,Ludhiana,Ludhiana Urban,22.04,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-04-01,Punjab,Ludhiana,Ludhiana Urban,24.25,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-07-01,Punjab,Ludhiana,Ludhiana Urban,22.18,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-10-01,Punjab,Ludhiana,Ludhiana Urban,21.16,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-01-01,Punjab,Ludhiana,Ludhiana Urban,23.0,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-04-01,Punjab,Ludhiana,Ludhiana Urban,24.54,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-07-01,Punjab,Ludhiana,Ludhiana Urban,23.04,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-10-01,Punjab,Ludhiana,Ludhiana Urban,19.85,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-01-01,Maharashtra,Nagpur,Nagpur,20.22,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-04-01,Maharashtra,Nagpur,Nagpur,20.86,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-07-01,Maharashtra,Nagpur,Nagpur,19.1,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-10-01,Maharashtra,Nagpur,Nagpur,16.79,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-01-01,Maharashtra,Nagpur,Nagpur,19.09,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-04-01,Maharashtra,Nagpur,Nagpur,20.88,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-07-01,Maharashtra,Nagpur,Nagpur,20.17,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-10-01,Maharashtra,Nagpur,Nagpur,17.59,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-01-01,Maharashtra,Nagpur,Nagpur,19.5,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-04-01,Maharashtra,Nagpur,Nagpur,20.14,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-07-01,Maharashtra,Nagpur,Nagpur,18.59,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-10-01,Maharashtra,Nagpur,Nagpur,18.01,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-01-01,Maharashtra,Nagpur,Nagpur,18.27,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-04-01,Maharashtra,Nagpur,Nagpur,21.06,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-07-01,Maharashtra,Nagpur,Nagpur,19.69,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-10-01,Maharashtra,Nagpur,Nagpur,16.89,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-01-01,Maharashtra,Nagpur,Nagpur,19.63,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-04-01,Maharashtra,Nagpur,Nagpur,22.0,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-07-01,Maharashtra,Nagpur,Nagpur,19.34,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-10-01,Maharashtra,Nagpur,Nagpur,18.15,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-01-01,Maharashtra,Nagpur,Nagpur,19.29,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-04-01,Maharashtra,Nagpur,Nagpur,21.63,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-07-01,Maharashtra,Nagpur,Nagpur,18.84,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-10-01,Maharashtra,Nagpur,Nagpur,18.16,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-01-01,Maharashtra,Nagpur,Nagpur,19.98,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-04-01,Maharashtra,Nagpur,Nagpur,21.63,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-07-01,Maharashtra,Nagpur,Nagpur,18.12,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-10-01,Maharashtra,Nagpur,Nagpur,16.59,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-01-01,Maharashtra,Nagpur,Nagpur,20.38,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-04-01,Maharashtra,Nagpur,Nagpur,21.94,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-07-01,Maharashtra,Nagpur,Nagpur,20.29,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-10-01,Maharashtra,Nagpur,Nagpur,17.34,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-01-01,Bihar,Patna,Patna,14.4,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-04-01,Bihar,Patna,Patna,15.94,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-07-01,Bihar,Patna,Patna,13.99,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-10-01,Bihar,Patna,Patna,12.08,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-01-01,Bihar,Patna,Patna,13.88,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-04-01,Bihar,Patna,Patna,15.66,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-07-01,Bihar,Patna,Patna,13.77,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-10-01,Bihar,Patna,Patna,12.88,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-01-01,Bihar,Patna,Patna,14.68,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-04-01,Bihar,Patna,Patna,16.96,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-07-01,Bihar,Patna,Patna,15.11,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-10-01,Bihar,Patna,Patna,12.24,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-01-01,Bihar,Patna,Patna,14.77,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-04-01,Bihar,Patna,Patna,16.02,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-07-01,Bihar,Patna,Patna,14.15,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-10-01,Bihar,Patna,Patna,12.55,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-01-01,Bihar,Patna,Patna,13.86,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-04-01,Bihar,Patna,Patna,17.26,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-07-01,Bihar,Patna,Patna,15.11,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-10-01,Bihar,Patna,Patna,12.05,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-01-01,Bihar,Patna,Patna,14.6,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-04-01,Bihar,Patna,Patna,15.51,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-07-01,Bihar,Patna,Patna,14.42,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-10-01,Bihar,Patna,Patna,12.92,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-01-01,Bihar,Patna,Patna,14.72,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-04-01,Bihar,Patna,Patna,17.23,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-07-01,Bihar,Patna,Patna,13.79,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-10-01,Bihar,Patna,Patna,12.49,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-01-01,Bihar,Patna,Patna,13.69,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-04-01,Bihar,Patna,Patna,15.44,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-07-01,Bihar,Patna,Patna,14.78,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-10-01,Bihar,Patna,Patna,14.61,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-01-01,Maharashtra,Pune,Pune,25.58,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-04-01,Maharashtra,Pune,Pune,27.63,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-07-01,Maharashtra,Pune,Pune,26.16,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2018-10-01,Maharashtra,Pune,Pune,23.9,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-01-01,Maharashtra,Pune,Pune,25.93,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-04-01,Maharashtra,Pune,Pune,26.81,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-07-01,Maharashtra,Pune,Pune,25.98,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2019-10-01,Maharashtra,Pune,Pune,24.68,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-01-01,Maharashtra,Pune,Pune,24.69,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-04-01,Maharashtra,Pune,Pune,27.28,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-07-01,Maharashtra,Pune,Pune,26.3,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2020-10-01,Maharashtra,Pune,Pune,24.22,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-01-01,Maharashtra,Pune,Pune,26.6,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-04-01,Maharashtra,Pune,Pune,27.97,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-07-01,Maharashtra,Pune,Pune,26.18,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2021-10-01,Maharashtra,Pune,Pune,24.78,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-01-01,Maharashtra,Pune,Pune,24.76,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-04-01,Maharashtra,Pune,Pune,28.81,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-07-01,Maharashtra,Pune,Pune,25.83,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2022-10-01,Maharashtra,Pune,Pune,25.32,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-01-01,Maharashtra,Pune,Pune,28.2,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-04-01,Maharashtra,Pune,Pune,27.29,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-07-01,Maharashtra,Pune,Pune,27.05,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2023-10-01,Maharashtra,Pune,Pune,24.88,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-01-01,Maharashtra,Pune,Pune,27.89,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-04-01,Maharashtra,Pune,Pune,27.26,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-07-01,Maharashtra,Pune,Pune,26.6,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2024-10-01,Maharashtra,Pune,Pune,25.93,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-01-01,Maharashtra,Pune,Pune,26.88,Winter,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-04-01,Maharashtra,Pune,Pune,27.47,Pre-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-07-01,Maharashtra,Pune,Pune,26.3,Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset
+2025-10-01,Maharashtra,Pune,Pune,23.41,Post-Monsoon,0.0,20.5937,78.9629,User-Uploaded-Dataset

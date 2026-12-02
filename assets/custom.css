@@ -1,0 +1,787 @@
+/* =========================================================
+   HydroGuard 2.0 — Vibrant Premium UI
+   Fonts: Outfit (Display) + Plus Jakarta Sans (Body)
+   Theme: Deep Ocean · Electric Emerald · Coral · Amber · Violet
+   ========================================================= */
+
+/* NOTE: Do NOT import Material Symbols — Streamlit loads it. */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+/* ── Design Tokens ── */
+:root {
+    /* Primary Palette */
+    --forest:       #022C22;
+    --emerald-dark: #064E3B;
+    --emerald:      #059669;
+    --emerald-mid:  #10B981;
+    --mint:         #34D399;
+    --teal:         #0D9488;
+    --cyan:         #06B6D4;
+    --sky:          #0EA5E9;
+    --ocean:        #0369A1;
+
+    /* Accent Palette */
+    --violet:       #7C3AED;
+    --purple:       #9333EA;
+    --amber:        #F59E0B;
+    --orange:       #EA580C;
+    --coral:        #F43F5E;
+    --rose:         #E11D48;
+
+    /* Status Colors */
+    --safe-clr:     #059669;
+    --safe-bg:      #ECFDF5;
+    --safe-border:  #6EE7B7;
+    --mod-clr:      #D97706;
+    --mod-bg:       #FFFBEB;
+    --mod-border:   #FCD34D;
+    --low-clr:      #EA580C;
+    --low-bg:       #FFF7ED;
+    --low-border:   #FDBA74;
+    --crit-clr:     #E11D48;
+    --crit-bg:      #FFF1F2;
+    --crit-border:  #FDA4AF;
+
+    /* Surface */
+    --bg-page:      #F0FDF8;
+    --bg-card:      #FFFFFF;
+    --text-primary: #0C1A14;
+    --text-sec:     #374151;
+    --text-muted:   #6B7280;
+    --border:       #D1FAE5;
+    --border-mid:   #A7F3D0;
+
+    /* Radius & Shadow */
+    --r-sm: 10px;
+    --r-md: 16px;
+    --r-lg: 24px;
+    --r-xl: 32px;
+    --shadow-sm: 0 2px 8px rgba(6,78,59,0.07);
+    --shadow-md: 0 6px 24px rgba(6,78,59,0.11);
+    --shadow-lg: 0 16px 48px rgba(6,78,59,0.16);
+    --shadow-glow: 0 0 32px rgba(16,185,129,0.25);
+}
+
+/* ── Page Background ── */
+html, body, .stApp {
+    background: linear-gradient(160deg, #F0FDF8 0%, #ECFDF5 40%, #EFF6FF 80%, #F5F3FF 100%) !important;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    color: var(--text-primary);
+}
+
+/* ── Prose Typography (never icons) ── */
+.stMarkdown p, .stMarkdown li, .stMarkdown td, .stMarkdown th,
+div[data-testid="stMarkdownContainer"] p,
+div[data-testid="stCaptionContainer"] p,
+.stText p,
+label[data-testid="stWidgetLabel"] p,
+div[data-testid="stMetricLabel"] p,
+div[data-testid="stMetricValue"] p {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', sans-serif !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.025em !important;
+    color: var(--emerald-dark) !important;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 7px; height: 7px; }
+::-webkit-scrollbar-track { background: #D1FAE5; border-radius: 99px; }
+::-webkit-scrollbar-thumb { background: linear-gradient(180deg,#059669,#0D9488); border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: var(--violet); }
+
+/* ── Main Container ── */
+.block-container {
+    padding-top: 1.4rem !important;
+    padding-bottom: 3rem !important;
+    padding-left: 2rem !important;
+    padding-right: 2rem !important;
+    max-width: 1440px !important;
+}
+
+/* ===================================================
+   SIDEBAR — Deep Forest Gradient
+   =================================================== */
+section[data-testid="stSidebar"] {
+    background: linear-gradient(190deg, #022C22 0%, #064E3B 45%, #065F46 75%, #0D9488 100%) !important;
+    border-right: none !important;
+    box-shadow: 4px 0 24px rgba(2,44,34,0.35) !important;
+}
+
+/* Sidebar text */
+section[data-testid="stSidebar"] .stMarkdown p,
+section[data-testid="stSidebar"] label p,
+section[data-testid="stSidebar"] .stCaption p {
+    color: #A7F3D0 !important;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+section[data-testid="stSidebar"] h3,
+section[data-testid="stSidebar"] h2 {
+    color: #ECFDF5 !important;
+}
+
+/* Radio options in sidebar */
+section[data-testid="stSidebar"] label[data-testid="stWidgetLabel"] p {
+    color: #D1FAE5 !important;
+    font-weight: 600 !important;
+    font-size: 0.88rem !important;
+}
+
+/* Sidebar divider */
+section[data-testid="stSidebar"] hr {
+    border-color: rgba(167,243,208,0.2) !important;
+}
+
+/* Sidebar info box */
+section[data-testid="stSidebar"] .stAlert {
+    background: rgba(16,185,129,0.12) !important;
+    border: 1px solid rgba(52,211,153,0.3) !important;
+    border-radius: var(--r-sm) !important;
+}
+section[data-testid="stSidebar"] .stAlert p {
+    color: #A7F3D0 !important;
+}
+
+/* ── Sidebar Brand ── */
+.sidebar-brand-box {
+    text-align: center;
+    padding: 1.4rem 0.5rem 1rem 0.5rem;
+    margin-bottom: 0.6rem;
+}
+
+.brand-icon-halo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #34D399 0%, #059669 50%, #0D9488 100%);
+    border-radius: 18px;
+    font-size: 1.9rem;
+    box-shadow: 0 8px 24px rgba(52,211,153,0.45), inset 0 1px 0 rgba(255,255,255,0.3);
+    margin-bottom: 0.7rem;
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%,100% { transform: translateY(0px); }
+    50%      { transform: translateY(-5px); }
+}
+
+/* ===================================================
+   HERO BANNER — Aurora Gradient
+   =================================================== */
+.hero-banner {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg,
+        #022C22 0%, #064E3B 18%, #065F46 36%,
+        #047857 52%, #059669 64%, #0D9488 78%,
+        #0369A1 90%, #7C3AED 100%);
+    color: #FFFFFF;
+    border-radius: var(--r-xl);
+    padding: 2.5rem 2.8rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 20px 60px -12px rgba(2,44,34,0.5), 0 8px 20px rgba(124,58,237,0.15);
+    border: 1px solid rgba(255,255,255,0.12);
+}
+
+/* Aurora glow blobs */
+.hero-banner::before {
+    content: "";
+    position: absolute;
+    top: -60%;
+    left: -10%;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(52,211,153,0.22) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+    animation: pulse-blob 6s ease-in-out infinite;
+}
+
+.hero-banner::after {
+    content: "";
+    position: absolute;
+    bottom: -50%;
+    right: -10%;
+    width: 420px;
+    height: 420px;
+    background: radial-gradient(circle, rgba(124,58,237,0.2) 0%, rgba(6,182,212,0.1) 50%, transparent 75%);
+    border-radius: 50%;
+    pointer-events: none;
+    animation: pulse-blob 8s ease-in-out infinite reverse;
+}
+
+@keyframes pulse-blob {
+    0%,100% { transform: scale(1) translate(0,0); opacity: 0.8; }
+    50%      { transform: scale(1.15) translate(2%,2%); opacity: 1; }
+}
+
+.hero-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.38rem 1rem;
+    background: rgba(255,255,255,0.14);
+    backdrop-filter: blur(14px);
+    border: 1px solid rgba(255,255,255,0.28);
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #A7F3D0;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.hero-title {
+    font-family: 'Outfit', sans-serif !important;
+    font-size: 2.5rem !important;
+    font-weight: 900 !important;
+    color: #FFFFFF !important;
+    margin: 0 0 0.6rem 0 !important;
+    line-height: 1.1 !important;
+    letter-spacing: -0.03em !important;
+    text-shadow: 0 2px 20px rgba(0,0,0,0.2);
+}
+
+.hero-subtitle {
+    font-size: 1.05rem;
+    color: rgba(236,253,245,0.88);
+    margin: 0;
+    max-width: 880px;
+    line-height: 1.6;
+    font-weight: 400;
+}
+
+/* ── Live Pulse Dot ── */
+.live-dot {
+    width: 9px; height: 9px;
+    background: #34D399;
+    border-radius: 50%;
+    display: inline-block;
+    box-shadow: 0 0 0 0 rgba(52,211,153,0.8);
+    animation: pulse-green 2s infinite;
+}
+
+@keyframes pulse-green {
+    0%   { transform: scale(0.9); box-shadow: 0 0 0 0 rgba(52,211,153,0.8); }
+    70%  { transform: scale(1);   box-shadow: 0 0 0 10px rgba(52,211,153,0); }
+    100% { transform: scale(0.9); box-shadow: 0 0 0 0 rgba(52,211,153,0); }
+}
+
+/* ===================================================
+   KPI / METRIC CARDS — Colourful Gradient Variants
+   =================================================== */
+.kpi-card {
+    background: #FFFFFF;
+    border-radius: var(--r-md);
+    padding: 1.5rem 1.65rem;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-sm);
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.28s cubic-bezier(0.16,1,0.3,1), box-shadow 0.28s ease;
+}
+
+.kpi-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transition: opacity 0.28s ease;
+    border-radius: var(--r-md);
+}
+
+.kpi-card:hover {
+    transform: translateY(-6px) scale(1.01);
+    box-shadow: var(--shadow-lg);
+}
+
+.kpi-card:hover::before { opacity: 1; }
+
+/* Emerald card */
+.kpi-card-emerald {
+    border-top: 5px solid var(--emerald);
+    background: linear-gradient(145deg, #FFFFFF 60%, #ECFDF5 100%);
+}
+.kpi-card-emerald::before {
+    background: linear-gradient(135deg, rgba(5,150,105,0.04), transparent);
+}
+
+/* Safe / Mint card */
+.kpi-card-safe {
+    border-top: 5px solid var(--cyan);
+    background: linear-gradient(145deg, #FFFFFF 60%, #ECFEFF 100%);
+}
+.kpi-card-safe::before {
+    background: linear-gradient(135deg, rgba(6,182,212,0.04), transparent);
+}
+
+/* Critical / Rose card */
+.kpi-card-critical {
+    border-top: 5px solid var(--rose);
+    background: linear-gradient(145deg, #FFFFFF 60%, #FFF1F2 100%);
+}
+.kpi-card-critical::before {
+    background: linear-gradient(135deg, rgba(225,29,72,0.04), transparent);
+}
+
+/* Ocean / Sky card */
+.kpi-card-ocean {
+    border-top: 5px solid var(--violet);
+    background: linear-gradient(145deg, #FFFFFF 60%, #F5F3FF 100%);
+}
+.kpi-card-ocean::before {
+    background: linear-gradient(135deg, rgba(124,58,237,0.04), transparent);
+}
+
+.kpi-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 0.65rem;
+}
+
+.kpi-title {
+    font-size: 0.75rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+}
+
+.kpi-icon-wrap {
+    width: 42px; height: 42px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    flex-shrink: 0;
+}
+
+.icon-emerald  { background: linear-gradient(135deg,#A7F3D0,#6EE7B7); box-shadow: 0 4px 12px rgba(5,150,105,0.25); }
+.icon-safe     { background: linear-gradient(135deg,#A5F3FC,#67E8F9); box-shadow: 0 4px 12px rgba(6,182,212,0.25); }
+.icon-critical { background: linear-gradient(135deg,#FECDD3,#FDA4AF); box-shadow: 0 4px 12px rgba(225,29,72,0.25); }
+.icon-ocean    { background: linear-gradient(135deg,#DDD6FE,#C4B5FD); box-shadow: 0 4px 12px rgba(124,58,237,0.25); }
+
+.kpi-value {
+    font-family: 'Outfit', sans-serif !important;
+    font-size: 2.4rem;
+    font-weight: 900;
+    line-height: 1.05;
+    margin-bottom: 0.3rem;
+    color: var(--text-primary);
+}
+
+.kpi-value-safe     { color: var(--cyan); }
+.kpi-value-critical { color: var(--rose); }
+.kpi-value-ocean    { color: var(--violet); }
+.kpi-value-emerald  { color: var(--emerald); }
+
+.kpi-subtitle {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    font-weight: 500;
+    margin-top: 0.1rem;
+}
+
+/* ── Gradient Text Utilities ── */
+.gradient-text {
+    background: linear-gradient(135deg, #064E3B 0%, #059669 40%, #0D9488 70%, #0EA5E9 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    display: inline-block;
+}
+
+.gradient-text-violet {
+    background: linear-gradient(135deg, #7C3AED 0%, #9333EA 50%, #06B6D4 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    display: inline-block;
+}
+
+.gradient-text-critical {
+    background: linear-gradient(135deg, #BE123C 0%, #E11D48 50%, #F43F5E 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    display: inline-block;
+}
+
+/* ===================================================
+   SECTION HEADER — Colourful Accent Bar
+   =================================================== */
+.section-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid;
+    border-image: linear-gradient(90deg, #059669, #06B6D4, #7C3AED) 1;
+}
+
+/* ===================================================
+   ALERT / STATUS BOXES
+   =================================================== */
+.alert-box {
+    border-radius: var(--r-md);
+    padding: 1.3rem 1.6rem;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 1.1rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.alert-box:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.alert-critical {
+    background: linear-gradient(135deg, #FFF1F2, #FFE4E6 100%);
+    border-left: 6px solid var(--rose);
+    border: 1px solid var(--crit-border);
+    border-left: 6px solid var(--rose);
+    color: #881337;
+}
+
+.alert-low {
+    background: linear-gradient(135deg, #FFF7ED, #FFEDD5 100%);
+    border: 1px solid var(--low-border);
+    border-left: 6px solid var(--orange);
+    color: #7C2D12;
+}
+
+.alert-moderate {
+    background: linear-gradient(135deg, #FFFBEB, #FEF3C7 100%);
+    border: 1px solid var(--mod-border);
+    border-left: 6px solid var(--amber);
+    color: #78350F;
+}
+
+.alert-safe {
+    background: linear-gradient(135deg, #ECFDF5, #D1FAE5 100%);
+    border: 1px solid var(--safe-border);
+    border-left: 6px solid var(--emerald);
+    color: #064E3B;
+}
+
+/* ===================================================
+   STATUS BADGES — Pill shaped
+   =================================================== */
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.42rem 1.05rem;
+    font-size: 0.8rem;
+    font-weight: 800;
+    border-radius: 9999px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    font-family: 'Outfit', sans-serif;
+}
+
+.badge-safe     { background: linear-gradient(135deg,#059669,#0D9488); color: #fff; box-shadow: 0 4px 14px rgba(5,150,105,0.35); }
+.badge-moderate { background: linear-gradient(135deg,#F59E0B,#EA580C); color: #fff; box-shadow: 0 4px 14px rgba(245,158,11,0.35); }
+.badge-low      { background: linear-gradient(135deg,#EA580C,#E11D48); color: #fff; box-shadow: 0 4px 14px rgba(234,88,12,0.35); }
+.badge-critical { background: linear-gradient(135deg,#E11D48,#9F1239); color: #fff; box-shadow: 0 4px 14px rgba(225,29,72,0.4); animation: badge-pulse 2s infinite; }
+
+@keyframes badge-pulse {
+    0%,100% { box-shadow: 0 4px 14px rgba(225,29,72,0.4); }
+    50%      { box-shadow: 0 4px 24px rgba(225,29,72,0.7); }
+}
+
+/* ===================================================
+   SECTION CARDS
+   =================================================== */
+.section-card {
+    background: rgba(255,255,255,0.85);
+    backdrop-filter: blur(12px);
+    border-radius: var(--r-lg);
+    padding: 1.8rem 2rem;
+    border: 1px solid rgba(167,243,208,0.4);
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 1.5rem;
+    transition: box-shadow 0.25s ease;
+}
+
+.section-card:hover {
+    box-shadow: var(--shadow-md);
+}
+
+/* ── Rule Cards (Expert System) ── */
+.rule-card {
+    background: linear-gradient(135deg, #FFFFFF, #ECFDF5);
+    border: 1px solid #A7F3D0;
+    border-left: 5px solid var(--emerald);
+    padding: 1rem 1.3rem;
+    border-radius: var(--r-sm);
+    margin-bottom: 0.9rem;
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.2s ease;
+}
+
+.rule-card:hover {
+    transform: translateX(4px);
+    border-left-color: var(--cyan);
+}
+
+.rule-card-critical {
+    background: linear-gradient(135deg, #FFFFFF, #FFF1F2);
+    border-left: 5px solid var(--rose);
+    border-color: #FECDD3;
+}
+
+/* ===================================================
+   STREAMLIT BUTTONS
+   =================================================== */
+div.stButton > button {
+    font-family: 'Outfit', sans-serif !important;
+    font-weight: 700 !important;
+    border-radius: var(--r-sm) !important;
+    padding: 0.65rem 1.6rem !important;
+    letter-spacing: 0.03em !important;
+    transition: all 0.25s cubic-bezier(0.16,1,0.3,1) !important;
+    font-size: 0.95rem !important;
+}
+
+div.stButton > button[kind="primary"] {
+    background: linear-gradient(135deg, #059669 0%, #0D9488 60%, #0369A1 100%) !important;
+    color: #FFFFFF !important;
+    border: none !important;
+    box-shadow: 0 6px 20px rgba(5,150,105,0.4), inset 0 1px 0 rgba(255,255,255,0.2) !important;
+}
+
+div.stButton > button[kind="primary"]:hover {
+    transform: translateY(-3px) !important;
+    box-shadow: 0 10px 30px rgba(5,150,105,0.55), inset 0 1px 0 rgba(255,255,255,0.2) !important;
+    background: linear-gradient(135deg, #047857 0%, #0F766E 60%, #075985 100%) !important;
+}
+
+div.stButton > button:not([kind="primary"]) {
+    background: rgba(255,255,255,0.9) !important;
+    border: 1.5px solid #A7F3D0 !important;
+    color: var(--emerald-dark) !important;
+    backdrop-filter: blur(8px) !important;
+}
+
+div.stButton > button:not([kind="primary"]):hover {
+    background: linear-gradient(135deg,#ECFDF5,#D1FAE5) !important;
+    border-color: var(--emerald) !important;
+    color: var(--emerald-dark) !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 6px 18px rgba(5,150,105,0.2) !important;
+}
+
+/* ===================================================
+   STREAMLIT TABS
+   =================================================== */
+div[data-baseweb="tab-list"] {
+    background: rgba(236,253,245,0.7) !important;
+    border-radius: var(--r-sm) !important;
+    padding: 0.3rem !important;
+    gap: 0.25rem !important;
+    backdrop-filter: blur(10px);
+    border: 1px solid #A7F3D0 !important;
+}
+
+button[data-baseweb="tab"] {
+    font-family: 'Outfit', sans-serif !important;
+    font-weight: 700 !important;
+    font-size: 0.88rem !important;
+    padding: 0.55rem 1.1rem !important;
+    border-radius: 8px !important;
+    transition: all 0.2s ease !important;
+    color: var(--text-sec) !important;
+}
+
+button[data-baseweb="tab"][aria-selected="true"] {
+    background: linear-gradient(135deg, #059669, #0D9488) !important;
+    color: #FFFFFF !important;
+    box-shadow: 0 4px 14px rgba(5,150,105,0.35) !important;
+}
+
+button[data-baseweb="tab"]:hover:not([aria-selected="true"]) {
+    background: rgba(5,150,105,0.1) !important;
+    color: var(--emerald-dark) !important;
+}
+
+/* ===================================================
+   STREAMLIT METRICS
+   =================================================== */
+div[data-testid="stMetric"] {
+    background: rgba(255,255,255,0.85) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: var(--r-md) !important;
+    padding: 1.1rem 1.3rem !important;
+    backdrop-filter: blur(10px) !important;
+    box-shadow: var(--shadow-sm) !important;
+    transition: transform 0.22s ease, box-shadow 0.22s ease !important;
+}
+
+div[data-testid="stMetric"]:hover {
+    transform: translateY(-3px) !important;
+    box-shadow: var(--shadow-md) !important;
+}
+
+div[data-testid="stMetricValue"] {
+    font-family: 'Outfit', sans-serif !important;
+    font-weight: 800 !important;
+    color: var(--emerald-dark) !important;
+}
+
+div[data-testid="stMetricLabel"] {
+    color: var(--text-muted) !important;
+    font-weight: 600 !important;
+    font-size: 0.8rem !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.06em !important;
+}
+
+/* ===================================================
+   STREAMLIT SELECT / INPUT WIDGETS
+   =================================================== */
+div[data-baseweb="select"] > div {
+    border-radius: var(--r-sm) !important;
+    border-color: #A7F3D0 !important;
+    background: rgba(255,255,255,0.95) !important;
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    transition: border-color 0.2s, box-shadow 0.2s !important;
+}
+
+div[data-baseweb="select"] > div:focus-within {
+    border-color: var(--emerald) !important;
+    box-shadow: 0 0 0 3px rgba(5,150,105,0.18) !important;
+}
+
+div[data-baseweb="select"] [data-testid="stSelectbox"] {
+    background: rgba(236,253,245,0.5) !important;
+}
+
+/* ===================================================
+   EXPANDER
+   =================================================== */
+details[data-testid="stExpander"] {
+    border: 1.5px solid #A7F3D0 !important;
+    border-radius: var(--r-md) !important;
+    background: rgba(255,255,255,0.8) !important;
+    overflow: hidden !important;
+    backdrop-filter: blur(8px) !important;
+}
+
+details[data-testid="stExpander"] summary {
+    font-family: 'Outfit', sans-serif !important;
+    font-weight: 700 !important;
+    color: var(--emerald-dark) !important;
+    padding: 0.9rem 1.2rem !important;
+    background: linear-gradient(135deg,#ECFDF5,#D1FAE5) !important;
+}
+
+details[data-testid="stExpander"][open] summary {
+    border-bottom: 1px solid #A7F3D0 !important;
+}
+
+/* ===================================================
+   DATAFRAME / TABLE
+   =================================================== */
+div[data-testid="stDataFrame"] {
+    border-radius: var(--r-md) !important;
+    overflow: hidden !important;
+    border: 1px solid #A7F3D0 !important;
+    box-shadow: var(--shadow-sm) !important;
+}
+
+/* ===================================================
+   FILE UPLOADER
+   =================================================== */
+div[data-testid="stFileUploader"] {
+    border: 2px dashed #34D399 !important;
+    border-radius: var(--r-lg) !important;
+    background: linear-gradient(135deg,rgba(236,253,245,0.6),rgba(224,242,254,0.4)) !important;
+    padding: 1.5rem !important;
+    transition: border-color 0.2s, background 0.2s !important;
+}
+
+div[data-testid="stFileUploader"]:hover {
+    border-color: var(--violet) !important;
+    background: linear-gradient(135deg,rgba(245,243,255,0.6),rgba(236,253,245,0.4)) !important;
+}
+
+/* ===================================================
+   SPINNER / PROGRESS
+   =================================================== */
+div[data-testid="stSpinner"] p {
+    color: var(--emerald) !important;
+    font-weight: 600 !important;
+    font-family: 'Outfit', sans-serif !important;
+}
+
+/* ===================================================
+   DIVIDER
+   =================================================== */
+hr {
+    border: none !important;
+    height: 2px !important;
+    background: linear-gradient(90deg, transparent, #34D399, #06B6D4, #7C3AED, transparent) !important;
+    margin: 1.5rem 0 !important;
+    border-radius: 9999px !important;
+}
+
+/* ===================================================
+   CAPTION / INFO / SUCCESS / WARNING / ERROR
+   =================================================== */
+div[data-testid="stCaptionContainer"] p {
+    color: var(--text-muted) !important;
+    font-style: italic !important;
+}
+
+div[data-testid="stAlert"] {
+    border-radius: var(--r-md) !important;
+    border-width: 1.5px !important;
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+}
+
+/* ===================================================
+   PAGE SUBHEADERS (st.subheader)
+   =================================================== */
+h3[data-testid="stHeading"] {
+    color: var(--emerald-dark) !important;
+    font-weight: 800 !important;
+    padding-bottom: 0.4rem !important;
+    border-bottom: 3px solid !important;
+    border-image: linear-gradient(90deg,#059669,#06B6D4) 1 !important;
+    margin-bottom: 1rem !important;
+}
+
+/* ===================================================
+   DOWNLOAD BUTTON
+   =================================================== */
+div[data-testid="stDownloadButton"] > button {
+    background: linear-gradient(135deg,#F0FDF4,#ECFDF5) !important;
+    border: 1.5px solid #34D399 !important;
+    color: var(--emerald-dark) !important;
+    font-family: 'Outfit', sans-serif !important;
+    font-weight: 700 !important;
+    border-radius: var(--r-sm) !important;
+}
+
+div[data-testid="stDownloadButton"] > button:hover {
+    background: linear-gradient(135deg,#059669,#0D9488) !important;
+    color: #fff !important;
+    border-color: transparent !important;
+    box-shadow: 0 6px 18px rgba(5,150,105,0.4) !important;
+    transform: translateY(-2px) !important;
+}

@@ -1,0 +1,85 @@
+Date,State,District,Station,Latitude,Longitude,Water_Level_MBGL,Rainfall_MM,Season,Data_Source
+2018-01-15,Maharashtra,Pune,Haveli,18.5204,73.8567,7.99,18.7,Winter,Sample-Benchmark-Demo
+2018-05-15,Maharashtra,Pune,Haveli,18.5204,73.8567,9.67,26.9,Pre-Monsoon,Sample-Benchmark-Demo
+2018-08-15,Maharashtra,Pune,Haveli,18.5204,73.8567,3.54,219.4,Monsoon,Sample-Benchmark-Demo
+2018-11-15,Maharashtra,Pune,Haveli,18.5204,73.8567,5.98,76.5,Post-Monsoon,Sample-Benchmark-Demo
+2019-01-15,Maharashtra,Pune,Haveli,18.5204,73.8567,8.08,18.5,Winter,Sample-Benchmark-Demo
+2019-05-15,Maharashtra,Pune,Haveli,18.5204,73.8567,11.38,29.3,Pre-Monsoon,Sample-Benchmark-Demo
+2019-08-15,Maharashtra,Pune,Haveli,18.5204,73.8567,4.05,237.7,Monsoon,Sample-Benchmark-Demo
+2019-11-15,Maharashtra,Pune,Haveli,18.5204,73.8567,5.43,74.5,Post-Monsoon,Sample-Benchmark-Demo
+2020-01-15,Maharashtra,Pune,Haveli,18.5204,73.8567,8.03,17.4,Winter,Sample-Benchmark-Demo
+2020-05-15,Maharashtra,Pune,Haveli,18.5204,73.8567,10.57,30.7,Pre-Monsoon,Sample-Benchmark-Demo
+2020-08-15,Maharashtra,Pune,Haveli,18.5204,73.8567,4.72,214.6,Monsoon,Sample-Benchmark-Demo
+2020-11-15,Maharashtra,Pune,Haveli,18.5204,73.8567,5.7,78.5,Post-Monsoon,Sample-Benchmark-Demo
+2021-01-15,Maharashtra,Pune,Haveli,18.5204,73.8567,8.06,17.7,Winter,Sample-Benchmark-Demo
+2021-05-15,Maharashtra,Pune,Haveli,18.5204,73.8567,10.55,19.7,Pre-Monsoon,Sample-Benchmark-Demo
+2021-08-15,Maharashtra,Pune,Haveli,18.5204,73.8567,4.77,317.0,Monsoon,Sample-Benchmark-Demo
+2021-11-15,Maharashtra,Pune,Haveli,18.5204,73.8567,5.7,70.5,Post-Monsoon,Sample-Benchmark-Demo
+2022-01-15,Maharashtra,Pune,Haveli,18.5204,73.8567,8.45,12.8,Winter,Sample-Benchmark-Demo
+2022-05-15,Maharashtra,Pune,Haveli,18.5204,73.8567,11.7,22.7,Pre-Monsoon,Sample-Benchmark-Demo
+2022-08-15,Maharashtra,Pune,Haveli,18.5204,73.8567,4.03,273.6,Monsoon,Sample-Benchmark-Demo
+2022-11-15,Maharashtra,Pune,Haveli,18.5204,73.8567,6.7,82.4,Post-Monsoon,Sample-Benchmark-Demo
+2023-01-15,Maharashtra,Pune,Haveli,18.5204,73.8567,8.55,15.1,Winter,Sample-Benchmark-Demo
+2023-05-15,Maharashtra,Pune,Haveli,18.5204,73.8567,10.8,26.7,Pre-Monsoon,Sample-Benchmark-Demo
+2023-08-15,Maharashtra,Pune,Haveli,18.5204,73.8567,4.84,313.0,Monsoon,Sample-Benchmark-Demo
+2023-11-15,Maharashtra,Pune,Haveli,18.5204,73.8567,6.58,81.5,Post-Monsoon,Sample-Benchmark-Demo
+2024-01-15,Maharashtra,Pune,Haveli,18.5204,73.8567,8.33,15.7,Winter,Sample-Benchmark-Demo
+2024-05-15,Maharashtra,Pune,Haveli,18.5204,73.8567,11.51,26.6,Pre-Monsoon,Sample-Benchmark-Demo
+2024-08-15,Maharashtra,Pune,Haveli,18.5204,73.8567,5.51,353.0,Monsoon,Sample-Benchmark-Demo
+2024-11-15,Maharashtra,Pune,Haveli,18.5204,73.8567,6.3,81.6,Post-Monsoon,Sample-Benchmark-Demo
+2018-01-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,27.53,11.3,Winter,Sample-Benchmark-Demo
+2018-05-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,28.92,20.4,Pre-Monsoon,Sample-Benchmark-Demo
+2018-08-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,25.12,261.3,Monsoon,Sample-Benchmark-Demo
+2018-11-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,25.94,56.1,Post-Monsoon,Sample-Benchmark-Demo
+2019-01-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,27.96,13.0,Winter,Sample-Benchmark-Demo
+2019-05-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,30.08,25.6,Pre-Monsoon,Sample-Benchmark-Demo
+2019-08-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,26.13,208.5,Monsoon,Sample-Benchmark-Demo
+2019-11-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,26.76,84.0,Post-Monsoon,Sample-Benchmark-Demo
+2020-01-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,28.74,10.5,Winter,Sample-Benchmark-Demo
+2020-05-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,30.77,29.7,Pre-Monsoon,Sample-Benchmark-Demo
+2020-08-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,27.22,325.6,Monsoon,Sample-Benchmark-Demo
+2020-11-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,28.07,48.4,Post-Monsoon,Sample-Benchmark-Demo
+2021-01-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,29.53,18.3,Winter,Sample-Benchmark-Demo
+2021-05-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,31.3,26.8,Pre-Monsoon,Sample-Benchmark-Demo
+2021-08-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,27.55,248.2,Monsoon,Sample-Benchmark-Demo
+2021-11-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,28.53,58.2,Post-Monsoon,Sample-Benchmark-Demo
+2022-01-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,30.96,18.5,Winter,Sample-Benchmark-Demo
+2022-05-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,32.73,24.6,Pre-Monsoon,Sample-Benchmark-Demo
+2022-08-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,28.69,323.8,Monsoon,Sample-Benchmark-Demo
+2022-11-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,29.22,67.4,Post-Monsoon,Sample-Benchmark-Demo
+2023-01-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,31.51,15.2,Winter,Sample-Benchmark-Demo
+2023-05-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,33.66,23.9,Pre-Monsoon,Sample-Benchmark-Demo
+2023-08-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,29.44,248.8,Monsoon,Sample-Benchmark-Demo
+2023-11-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,30.19,65.3,Post-Monsoon,Sample-Benchmark-Demo
+2024-01-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,32.3,14.2,Winter,Sample-Benchmark-Demo
+2024-05-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,34.08,28.8,Pre-Monsoon,Sample-Benchmark-Demo
+2024-08-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,29.98,352.2,Monsoon,Sample-Benchmark-Demo
+2024-11-15,Punjab,Ludhiana,Ludhiana Central,30.901,75.8573,30.97,77.0,Post-Monsoon,Sample-Benchmark-Demo
+2018-01-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,34.83,13.8,Winter,Sample-Benchmark-Demo
+2018-05-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,37.04,29.1,Pre-Monsoon,Sample-Benchmark-Demo
+2018-08-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,32.15,340.2,Monsoon,Sample-Benchmark-Demo
+2018-11-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,33.09,62.2,Post-Monsoon,Sample-Benchmark-Demo
+2019-01-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,36.23,11.4,Winter,Sample-Benchmark-Demo
+2019-05-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,38.38,31.0,Pre-Monsoon,Sample-Benchmark-Demo
+2019-08-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,33.52,249.8,Monsoon,Sample-Benchmark-Demo
+2019-11-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,34.27,80.4,Post-Monsoon,Sample-Benchmark-Demo
+2020-01-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,37.15,19.1,Winter,Sample-Benchmark-Demo
+2020-05-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,39.15,26.1,Pre-Monsoon,Sample-Benchmark-Demo
+2020-08-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,33.87,245.3,Monsoon,Sample-Benchmark-Demo
+2020-11-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,36.09,58.3,Post-Monsoon,Sample-Benchmark-Demo
+2021-01-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,38.55,17.6,Winter,Sample-Benchmark-Demo
+2021-05-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,40.58,29.3,Pre-Monsoon,Sample-Benchmark-Demo
+2021-08-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,35.26,205.7,Monsoon,Sample-Benchmark-Demo
+2021-11-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,36.15,66.9,Post-Monsoon,Sample-Benchmark-Demo
+2022-01-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,39.58,13.7,Winter,Sample-Benchmark-Demo
+2022-05-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,41.35,19.3,Pre-Monsoon,Sample-Benchmark-Demo
+2022-08-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,36.5,299.9,Monsoon,Sample-Benchmark-Demo
+2022-11-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,37.36,49.4,Post-Monsoon,Sample-Benchmark-Demo
+2023-01-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,40.43,11.2,Winter,Sample-Benchmark-Demo
+2023-05-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,42.32,29.8,Pre-Monsoon,Sample-Benchmark-Demo
+2023-08-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,37.3,210.3,Monsoon,Sample-Benchmark-Demo
+2023-11-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,38.74,84.0,Post-Monsoon,Sample-Benchmark-Demo
+2024-01-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,40.93,17.8,Winter,Sample-Benchmark-Demo
+2024-05-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,43.11,31.7,Pre-Monsoon,Sample-Benchmark-Demo
+2024-08-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,38.31,326.6,Monsoon,Sample-Benchmark-Demo
+2024-11-15,Rajasthan,Jaipur,Sanganer,26.8183,75.7667,39.69,67.3,Post-Monsoon,Sample-Benchmark-Demo
